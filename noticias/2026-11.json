@@ -28282,6 +28282,16 @@
   "vista": "2026-11-27T23:29:55.004Z"
  },
  {
+  "titulo": "Antonio vota a Vox y Menty al PSOE, la pareja de la España polarizada: \"Ahí tienes la puerta y si quieres te vas\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/2026/11/27/6b09b874e4d4d8fb548b4587.html",
+  "fecha": "2026-11-27T21:44:55.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
+ },
+ {
   "titulo": "Frente Amplio desafía la cordura y apela a una remontada épica en el cierre de campaña",
   "medio": "ABC",
   "url": "https://www.abc.es/espana/frente-amplio-desafia-cordura-apela-remontada-epica-20261127212312-nt.html",
@@ -28753,5 +28763,57 @@
    "psoe"
   ],
   "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Pedro Sánchez es queda sense la seva portada final",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/media/pedro-sanchez-queda-seva-portada-final_129_5926165.html",
+  "fecha": "2026-11-28T17:54:50.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
+ },
+ {
+  "titulo": "Sánchez busca el miracle: on podria guanyar les eleccions?",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/sanchez-busca-miracle-guanyar-eleccions_1_5925605.html",
+  "fecha": "2026-11-28T18:35:34.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
+ },
+ {
+  "titulo": "El PP denuncia al PSOE en Valencia por difundir propaganda en la jornada de reflexión",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/comunidad-valenciana/pp-denuncia-psoe-valencia-difundir-propaganda-jornada-20261128222224-nt.html",
+  "fecha": "2026-11-28T21:22:25.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
+ },
+ {
+  "titulo": "Ángel, el maestro que ganó a la 'policía educativa' del PP en el Constitucional por hablar de la huelga: “Hay que luchar”",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/politica/angel-maestro-gano-policia-educativa-pp-constitucional-hablar-huelga-hay-luchar_1_13698714.html",
+  "fecha": "2026-11-28T22:05:04.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
+ },
+ {
+  "titulo": "El voto obrero enfrenta al PSOE con Bildu, su socio más fiel, por el último escaño de Vizcaya",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b131021efa05d7d8b45b5.html",
+  "fecha": "2026-11-28T23:01:38.000Z",
+  "partidos": [
+   "bildu",
+   "psoe"
+  ],
+  "vista": "2026-11-28T23:42:53.928Z"
  }
 ]

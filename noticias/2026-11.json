@@ -27681,6 +27681,16 @@
   "vista": "2026-11-27T23:29:55.004Z"
  },
  {
+  "titulo": "La alcaldesa de Catarroja se queda sin el apoyo de Compromís para repartir tarjetas monedero",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/horta/alcaldesa-catarroja-queda-apoyo-compromis-repartir-tarjetas-20261127145138-nt.html",
+  "fecha": "2026-11-27T13:56:52.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
   "titulo": "Feijóo erige al PP en Barcelona en la “casa común de los catalanes” y apela al votante del PSOE y de Junts",
   "medio": "La Vanguardia",
   "url": "https://www.lavanguardia.com/politica/20261127/11695154/feijoo-erige-pp-barcelona-casa-comun-catalanes-apela-votante-psoe-junts.html",
@@ -28323,6 +28333,26 @@
   "vista": "2026-11-27T23:29:55.004Z"
  },
  {
+  "titulo": "Las izquierdas dan por descontado el voto catalán mientras PP y Vox tratan de convertirlo en su trampolín",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/izquierdas-dan-descontado-voto-catalan-pp-vox-tratan-convertirlo-trampolin_1_13698854.html",
+  "fecha": "2026-11-27T22:26:50.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "\"Los rojos\" pintados como \"el demonio\" en el bastión de la izquierda en Madrid: \"Hemos tenido a Aznar y a Rajoy y no pasó nada, pero Abascal es muy peligroso\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b003e40fdddffdf3c8b459a.html",
+  "fecha": "2026-11-27T23:04:29.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
   "titulo": "La angustia demográfica allana el final de la década perdida del PP en Canarias",
   "medio": "El Mundo",
   "url": "https://www.elmundo.es/espana/2026/11/28/6b0984f6fc6c8389188b4579.html",
@@ -28341,6 +28371,17 @@
    "psoe"
   ],
   "vista": "2026-11-28T07:55:49.412Z"
+ },
+ {
+  "titulo": "Sánchez se aferra al voto de las mujeres como en 2023 en busca de su suma mágica: 136 + 41, sin Junts",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b09d22fe85ece541a8b45b6.html",
+  "fecha": "2026-11-28T00:36:46.000Z",
+  "partidos": [
+   "junts",
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
  },
  {
   "titulo": "El Galapagar de Pedro Sánchez",
@@ -28453,5 +28494,264 @@
    "psoe"
   ],
   "vista": "2026-11-28T07:55:49.412Z"
+ },
+ {
+  "titulo": "Sánchez, Feijóo y Abascal ejercerán su derecho al voto en Madrid y Colau lo hará en Barcelona",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-abascal-ejerceran-derecho-voto-madrid-colau-hara-barcelona-20261128080951.html",
+  "fecha": "2026-11-28T07:09:51.000Z",
+  "partidos": [
+   "frente-amplio",
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Jornada de reflexión | Feijóo viaja a Ceuta, Sánchez y Rufián hacen deporte, Montero pasa el día con 'Rumba' y Colau con la familia",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/jornada-reflexion-directo-ultima-hora-agenda-hoy-los-candidatos-29n-descanso-familia-deporte_7066959_6.html",
+  "fecha": "2026-11-28T07:51:53.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio",
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Encendido de las luces de Navidad del CC El Muelle y todo el programa de actividades",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/encendido-luces-navidad-muelle-programa-actividades-20261127094816-nt.html",
+  "fecha": "2026-11-28T08:48:16.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Feijóo busca conquistar Moncloa tras una campaña apelando al \"cambio\" y al voto \"prestado\" socialista",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-conquistar-moncloa-campana-apelando-cambio-voto-prestado-socialista-20261128102953.html",
+  "fecha": "2026-11-28T09:29:53.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Feijóo visita Ceuta en la jornada de reflexión como muestra de \"apoyo y solidaridad\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/feijoo-visita-ceuta-jornada-reflexion-muestra-apoyo-solidaridad_1_13701045.html",
+  "fecha": "2026-11-28T09:46:04.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Feijóo se desplaza a Ceuta en plena jornada de reflexión para mostrar su \"apoyo y solidaridad\"",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-11-28/feijoo-ceuta-jornada-reflexion-elecciones_4474701/",
+  "fecha": "2026-11-28T09:47:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Feijóo pide un apoyo “fuerte” para gobernar tras las elecciones del 29-N",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261128/11695705/feijoo-pide-apoyo-fuerte-gobernar-elecciones-29-n.html",
+  "fecha": "2026-11-28T10:18:49.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Amor, bailes, 'Lecturas' y vídeos al estilo Lula, la campaña de Sánchez para frenar a PP y Vox",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-amor-bailes-lecturas-videos-estilo-lula-campana-sanchez-frenar-pp-vox-20261128113830.html",
+  "fecha": "2026-11-28T10:38:30.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Ada Colau pasa la jornada de reflexión en familia en Barcelona, donde votará mañana",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-ada-colau-pasa-jornada-reflexion-familia-barcelona-donde-votara-manana-20261128130629.html",
+  "fecha": "2026-11-28T12:06:29.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "A qué se dedicaba Ada Colau antes de la política: de los trabajos temporales al activismo social",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/que-se-dedicaba-ada-colau-antes-politica-trabajos-temporales-activismo-social_7067006_0.html",
+  "fecha": "2026-11-28T12:26:26.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "En qué colegio electoral votan Sánchez, Feijóo, Abascal, Colau y el resto de candidatos en las elecciones del 29-N",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-11-28/donde-hora-votan-sanchez-feijoo-abascal-resto-candidatos_4474751/",
+  "fecha": "2026-11-28T12:43:00.000Z",
+  "partidos": [
+   "frente-amplio",
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Felipe el Hermoso, Javier Milei y John Wayne, con Vox en la plaza de toros de València",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/politica/felipe-hermoso-javier-milei-john-wayne-vox-plaza-toros-valencia_130_13701317.html",
+  "fecha": "2026-11-28T12:45:11.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Las medidas clave del PP: una \"renta de activación\" ligará el cobro del IMV y otros subsidios a la búsqueda de empleo",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-11-28/medidas-clave-pp-renta-de-activacion-cobro-imv-empleo_4462240/",
+  "fecha": "2026-11-28T13:08:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Feijóo cumple su promesa a Juan Vivas y pasa el día de reflexión junto a él en Ceuta",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/feijoo-pasa-manana-dia-reflexion-ceuta-juan-jesus-vivas_7067041_0.html",
+  "fecha": "2026-11-28T13:24:18.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/irene-montero-pasa-jornada-reflexion-campo-perra-rumba-casa-familia_7067043_0.html",
+  "fecha": "2026-11-28T13:31:14.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "De los planes familiares de Sánchez, Colau, Montero y Rufián al viaje de Feijóo a Ceuta: así pasan los candidatos la jornada de reflexión",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/planes-familiares-sanchez-colau-montero-rufian-viaje-feijoo-ceuta-pasan-candidatos-jornada-reflexion_1_13701321.html",
+  "fecha": "2026-11-28T13:32:47.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio",
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Míriam Nogueras dedica el día de reflexión a una de sus grandes pasiones: el boxeo",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/miriam-nogueras-dedica-dia-reflexion-grandes-pasiones-boxeo_7067045_0.html",
+  "fecha": "2026-11-28T13:59:37.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Detenida una joven de 22 años en Jaca (Huesca) por agredir a una concejal de Vox",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261128/11695803/detenida-joven-22-anos-jaca-huesca-agredir-concejala-vox.html",
+  "fecha": "2026-11-28T14:06:48.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Dónde vota mañana cada candidato: Pedro Sánchez, Alberto Núñez Feijóo, Irene Montero, Ada Colau y Santiago Abascal",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/donde-vota-manana-cada-candidato-pedro-sanchez-alberto-nunez-feijoo-irene-montero-ada-colau-santiago-abascal_7064610_0.html",
+  "fecha": "2026-11-28T14:07:21.000Z",
+  "partidos": [
+   "frente-amplio",
+   "podemos",
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Pedro Sánchez sale a montar en bici por el campo con Begoña Gómez en la jornada de reflexión",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pedro-sanchez-sale-montar-bici-campo-begona-gomez-jornada-reflexion-20261128152227.html",
+  "fecha": "2026-11-28T14:22:27.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Pedro Sánchez practica ciclismo de montaña junto a su mujer, Begoña Gómez, en la jornada de reflexión",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pedro-sanchez-practica-ciclismo-montana-junto-su-mujer-begona-gomez-jornada-reflexion_7067059_0.html",
+  "fecha": "2026-11-28T14:59:31.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Detenida una mujer de 22 años por propinarle un puñetazo en el ojo a una concejala de Vox en Jaca",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/detenida-mujer-anos-propinarle-punetazo-ojo-concejala-20261128150132-nt.html",
+  "fecha": "2026-11-28T15:10:27.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "Pontón y Rego comparten café y optimismo en la jornada de reflexión del 29-N",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/galicia/ponton-rego-comparten-cafe-optimismo-jornada-reflexion-20261128161214-nt.html",
+  "fecha": "2026-11-28T15:12:14.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
+ },
+ {
+  "titulo": "El día de reflexión de los candidatos: Feijóo viaja a Ceuta mientras Sánchez hace deporte",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/dia-reflexion-candidatos-feijoo-ceuta-20261128100308-nt.html",
+  "fecha": "2026-11-28T17:06:26.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-28T17:36:26.862Z"
  }
 ]

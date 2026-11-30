@@ -29320,5 +29320,887 @@
    "vox"
   ],
   "vista": "2026-11-29T17:55:30.775Z"
+ },
+ {
+  "titulo": "Herido un apoderado del BNG tras una discusión en un colegio electoral de Mondariz-Balneario",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261129/11696389/herido-apoderado-bng-elecciones.html",
+  "fecha": "2026-11-29T19:07:37.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Compromís-Front Valenciá pierde un diputado, que gana a Vox, y se queda sin grupo propio en el Congreso",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/politica/compromis-front-valencia-acaricia-grupo-propio-congreso-primeros-sondeos_1_13703195.html",
+  "fecha": "2026-11-29T19:55:42.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Navarra contiene a la suma de derechas de PP y UPN y el PSN repite victoria en las generales",
+  "medio": "elDiario.es Navarra",
+  "url": "https://www.eldiario.es/navarra/navarra-contiene-suma-derechas-pp-upn-psn-repite-victoria-generales_1_13703413.html",
+  "fecha": "2026-11-29T21:25:39.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Aitor Esteban achaca a la polarización el naufragio del PNV, por primera vez sin grupo propio: \"Ya avisamos de la mayoría PP-Vox\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/aitor-esteban-achaca-polarizacion-los-malos-resultados-pnv-ya-advertimos-que-venia-un-gobierno-mayoria-pp-vox_7067341_0.html",
+  "fecha": "2026-11-29T21:31:15.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Irene Montero abandona la política després del naufragi de Podem",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-podem-eleccions-generals-2026-29n_1_5921718.html",
+  "fecha": "2026-11-29T21:34:23.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Junts no aixeca el cap a les generals i treu el pitjor resultat de la seva història",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-junts-eleccions-generals-2026-29n_1_5921735.html",
+  "fecha": "2026-11-29T21:42:26.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Alvise fracasa en sus primeras elecciones generales y se queda fuera del Congreso",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/alvise-fracasa-primeras-elecciones-generales-queda-fuera-congreso_1_13688340.html",
+  "fecha": "2026-11-29T21:50:37.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PSOE y EH Bildu ganan terreno en Euskadi y el PNV cae a su mínimo histórico",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261129/11696391/psoe-eh-bildu-ganan-terreno-euskadi-pnv-cae-minimo-historico.html",
+  "fecha": "2026-11-29T21:56:19.000Z",
+  "partidos": [
+   "bildu",
+   "pnv"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Batacazo de Podemos, que desaparece del Congreso once años después de su llegada: apenas 86.000 votos este 29N",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/batacazo-podemos-desaparece-congreso-once-anos-despues-apenas-votos_7067347_0.html",
+  "fecha": "2026-11-29T22:04:52.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Adelante Andalucía: \"El andalucismo entra en el Congreso para defenderse de cada ataque de la derecha y la ultraderecha\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/adelante-andalucia-andalucismo-entra-congreso-para-defender-cada-ataque-derecha-ultraderecha_7067350_0.html",
+  "fecha": "2026-11-29T22:08:41.000Z",
+  "partidos": [
+   "adelante"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Arnaldo Otegi celebra los resultados de Bildu: \"Somos la fuerza más votada de Euskal Herria\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/arnaldo-otegi-celebra-los-resultados-bildu-somos-fuerza-mas-votada-euskal-herria_7067344_0.html",
+  "fecha": "2026-11-29T22:16:39.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Navarra no suma: UPN y PP obtienen peor resultado juntos que en 2023 por separado",
+  "medio": "elDiario.es Navarra",
+  "url": "https://www.eldiario.es/navarra/navarra-no-suma-upn-pp-obtienen-peor-resultado-2023-separado_1_13703705.html",
+  "fecha": "2026-11-29T22:19:29.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Irene Montero abandona la política tras quedarse fuera del Congreso: \"Asumiré el mandato de las urnas\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/irene-montero-queda-fuera-congreso-logra-escanos-confluencias_1_13703212.html",
+  "fecha": "2026-11-29T22:20:49.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Frente Amplio fracasa en las elecciones y cosecha el peor resultado de la izquierda en 15 años",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-frente-amplio-sufre-debacle-29n-cierra-ciclo-izquierda-peor-resultado-15-anos-20261129232402.html",
+  "fecha": "2026-11-29T22:24:02.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El Frente Amplio y sus aliados se hunden y pierden más de la mitad de los escaños de Sumar: \"Nos ha faltado tiempo\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/frente-amplio-aliados-pierden-mitad-diputados-sumar_1_13703390.html",
+  "fecha": "2026-11-29T22:31:42.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Dos diputados para PSN-PSOE, dos para UPN-PP y otro para EH Bildu, con el 100% escrutado en Navarra",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/dos-diputados-psn-psoe-dos-upn-pp-eh-bildu-97-30-escrutado-navarra-844224-15.html",
+  "fecha": "2026-11-29T22:34:01.000Z",
+  "partidos": [
+   "bildu",
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Sin fiesta en ERC a pesar de los buenos resultados de Rufián: \"El problema son las izquierdas españolas, no es opinable\"",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/fiesta-erc-pesar-buenos-resultados-rufian-problema-son-izquierdas-espanolas-no-opinable_1_13703488.html",
+  "fecha": "2026-11-29T22:34:12.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Irene Montero abandonará la política y su escaño en la Eurocámara tras el batacazo de Podemos este 29N: \"Seguiré militando\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/irene-montero-tras-batacazo-podemos-este-29n-abandonare-politica-institucional_7067359_0.html",
+  "fecha": "2026-11-29T22:35:36.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "La derecha gana en Pamplona por delante del PSN y EH Bildu en tercera posición",
+  "medio": "elDiario.es Navarra",
+  "url": "https://www.eldiario.es/navarra/derecha-gana-pamplona-delante-psn-eh-bildu-tercera-posicion_1_13703261.html",
+  "fecha": "2026-11-29T22:36:07.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Irene Montero abandona la política institucional y su escaño en Europa tras sus malos resultados electorales",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-irene-montero-deja-politica-institucional-escano-europarlamento-malos-resultados-29n-20261129233720.html",
+  "fecha": "2026-11-29T22:37:20.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Podemos toca fondo e Irene Montero abandona la política institucional",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261129/11696446/irene-montero-anuncia-abandona-politica-institucional.html",
+  "fecha": "2026-11-29T22:37:48.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Coalición Canaria duplica su representación y UPC se queda fuera del Congreso",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/coalicion-canaria-duplica-representacion-upc-queda-fuera-congreso_1_13703479.html",
+  "fecha": "2026-11-29T22:37:57.000Z",
+  "partidos": [
+   "cc",
+   "upc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "La coalición UPN-PP suma dos diputados, ¿cómo se computan en el recuento final?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/local/navarra/20261129/11696450/coalicion-upn-pp-suma-dos-diputados-como-computan-recuento-final.html",
+  "fecha": "2026-11-29T22:39:08.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Ada Colau, después de los resultados de Frente Amplio: \"Las izquierdas no hemos sido capaces de responder\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/ada-colau-despues-los-resultados-frente-amplio-izquierda-no-suma_7067362_0.html",
+  "fecha": "2026-11-29T22:39:51.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PSC gana en 49 de las 50 principales ciudades catalanas pero ERC y PP recortan distancias",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696449/psc-gana-49-50-principales-ciudades-catalanas-erc-pp-recortan-distancias.html",
+  "fecha": "2026-11-29T22:42:42.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Junts cosecha el peor resultado de su espacio político en unas generales y deja de ser decisivo",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261129/11696443/junts-cosecha-peor-resultado-espacio-politico-elecciones-generales.html",
+  "fecha": "2026-11-29T22:45:22.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Un Rufián “sin nada a celebrar” dispara a ERC hasta los 11 escaños y logra ser cuarta fuerza en el Congreso",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261129/11696421/rufian-celebrar-dispara-erc-11-escanos-logra-cuarta-fuerza-congreso.html",
+  "fecha": "2026-11-29T22:48:18.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Del fenómeno fan de Rufián a la irrupción de Adelante Andalucía",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/del-fenomeno-fan-de-rufian-a-la-irrupcion-de-adelante-andalucia.html",
+  "fecha": "2026-11-29T22:57:45.000Z",
+  "partidos": [
+   "adelante",
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
+  "fecha": "2026-11-29T22:59:35.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El BNG iguala su mejor resultado histórico en el Congreso y obtiene tres escaños",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/bng-iguala-mejor-resultado-historico-congreso-obtiene-tres-escanos_1_13703840.html",
+  "fecha": "2026-11-29T23:01:28.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Rufián porta ERC a liderar l’oposició independentista",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-erc-eleccions-generals-2026-29n_1_5921734.html",
+  "fecha": "2026-11-29T23:02:12.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Pablo Iglesias, a Irene Montero tras anunciar su retirada de la política: \"Seguirás peleando desde trincheras más humildes\"",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-11-30/1qrt-pablo-iglesias-irene-montero-retirada-politica-podemos-trincheras_4475322/",
+  "fecha": "2026-11-29T23:07:00.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El Frente Amplio se hunde y pierde dos tercios de su representación",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696465/frente-amplio-hunde-elecciones-colau-pierde-dos-tercios-representacion.html",
+  "fecha": "2026-11-29T23:11:01.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Nogueras se estrella, ¿gana Puigdemont?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696467/nogueras-estrella-gana-puigdemont.html",
+  "fecha": "2026-11-29T23:11:05.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Un \"mal resultado sin paliativos\" golpea al PNV de Aitor Esteban que pierde dos diputados y su grupo parlamentario",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6f07fc6c83e3348b458e.html",
+  "fecha": "2026-11-29T23:13:11.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El Frente Amplio se hunde 18 escaños y la izquierda estatal se descompone devorado por los partidos periféricos",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0cb165e4d4d806198b4577.html",
+  "fecha": "2026-11-29T23:14:08.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PP se mantiene como primera fuerza en Valencia pese a la dana y un Vox al alza mientras la izquierda retrocede",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c7181e85ece320b8b4591.html",
+  "fecha": "2026-11-29T23:14:18.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Los partidos que estarán en el Congreso además de PSOE, PP, Vox y Frente Amplio: así quedan los escaños tras el resultado de las elecciones",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-11-30/partidos-minoritarios-escanos-congreso-1qrt_4475321/",
+  "fecha": "2026-11-29T23:15:00.000Z",
+  "partidos": [
+   "frente-amplio",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Jarro de agua fría para la nueva fórmula de Compromís",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/jarro-agua-fria-nueva-formula-compromis-20261129000112-nt.html",
+  "fecha": "2026-11-29T23:19:57.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El BNG revive la época dorada de Beiras y triplica su fuerza en el Congreso, pero no logra resquebrajar el feudo de Feijóo",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0ca83bfc6c8342078b4571.html",
+  "fecha": "2026-11-29T23:21:22.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El BNG celebra tener \"más fuerza\" en el Congreso, pero muestra su \"preocupación\" por la \"involución\" de un Gobierno PP-Vox",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/bng-celebra-tener-mas-fuerza-congreso-pero-muestra-su-preocupacion-por-involucion-un-gobierno-pp-vox_7067367_0.html",
+  "fecha": "2026-11-29T23:23:01.000Z",
+  "partidos": [
+   "bng",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Resultados de Podemos, el partido de Irene Montero, en las elecciones generales de 2026",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/elecciones/generales/resultados-podemos-partido-irene-montero-elecciones-generales-20261129215711-nt.html",
+  "fecha": "2026-11-29T23:28:53.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Vox revalida cinc anys després el seu millor resultat",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-vox-eleccions-generals-2026-29n_1_5921721.html",
+  "fecha": "2026-11-29T23:29:13.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El BNG sube de uno a tres diputados e iguala el máximo alcanzado en el año 2000",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/11/30/bng-sube-tres-diputados-iguala-maximo-alcazado-ano-2000/00031795994510552788942.htm",
+  "fecha": "2026-11-29T23:30:00.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
+  "fecha": "2026-11-29T23:31:14.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "La soledad de Rufián y la tempestad que viene con la ultraderecha",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696473/rufian-comparece-solitario-elecciones-generales-tension-esquerra.html",
+  "fecha": "2026-11-29T23:33:04.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Vox logra ser determinante en la gobernabilidad de España y marcar a Feijóo",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696454/vox-logra-determinante-gobernabilidad-espana-marcar-feijoo.html",
+  "fecha": "2026-11-29T23:34:14.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El batacazo del Frente Amplio les deja con solo tres diputados catalanes",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696480/batacazo-frente-amplio-elecciones-generales-29n-tres-diputados-catalunya.html",
+  "fecha": "2026-11-29T23:40:50.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PP arrasa en la zona dana al imponerse en 51 municipios mientra el PSOE se desploma y logra sólo 22",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/elecciones/generales/pp-impone-rotundidad-zona-dana-lhorta-20261129232138-nt.html",
+  "fecha": "2026-11-29T23:40:56.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "La derrota de Sánchez i el repte per a Feijóo",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/derrota-sanchez-repte-feijoo_129_5923287.html",
+  "fecha": "2026-11-29T23:41:16.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Sánchez marxa de la Moncloa a un milió de vots del PP",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-psoe-eleccions-generals-2026-29n_1_5921714.html",
+  "fecha": "2026-11-29T23:41:44.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Sondeo Sigma Dos: el PP sería la fuerza más votada en Aragón, mientras CHA y Teruel Existe pincharían",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/aragon/sondeo-sigma-dos-pp-fuerza-votada-aragon-20261129204913-nt.html",
+  "fecha": "2026-11-29T23:43:01.000Z",
+  "partidos": [
+   "existe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Ibarrola (UPN) celebra el cambio de ciclo en España, \"primer paso para el cambio de ciclo en Navarra\"",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/ibarrola-upn-celebra-cambio-ciclo-espana-primer-paso-cambio-ciclo-navarra-844261-15.html",
+  "fecha": "2026-11-29T23:43:50.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/fracasos-29n-democracia-21-iustitia-europa-pasando-irene-montero-alvise-perez_1_13698119.html",
+  "fecha": "2026-11-29T23:44:41.000Z",
+  "partidos": [
+   "podemos",
+   "salf"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Podemos se queda sin sitio e Irene Montero, sin escaño en el Congreso, abandona el de Europa",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/podemos-20261129231423-nt.html",
+  "fecha": "2026-11-29T23:44:47.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Ada Colau condiciona parte de su fracaso a Sánchez y le reprocha que «claramente, su estrategia del voto útil no ha funcionado»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/ada-colau-condiciona-parte-fracaso-sanchez-reprocha-20261129234447-nt.html",
+  "fecha": "2026-11-29T23:44:57.000Z",
+  "partidos": [
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "La unión de UPN y PP arrebata el primer puesto a los socialistas en Pamplona",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/30/union-upn-pp-arrebata-primer-puesto-socialistas-pamplona-844262-16.html",
+  "fecha": "2026-11-29T23:44:59.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
+  "fecha": "2026-11-29T23:45:16.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Cuándo empiezan a gobernar PP y Vox: los siguientes pasos tras las elecciones generales",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/elecciones/generales/empiezan-gobernar-pp-vox-siguientes-pasos-tras-20261129001634-nt.html",
+  "fecha": "2026-11-29T23:45:20.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El drama migratorio catapulta al bloque PP-Vox en Canarias",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/canarias/canarias-desmarca-resultado-nacional-escrutado-victoria-provisional-20261129223154-nt.html",
+  "fecha": "2026-11-29T23:47:23.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Sánchez aguanta a costa de hundir a sus socios de Frente Amplio",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/sanchez-aguanta-costa-hundir-socios-frente-amplio-20261129231334-nt.html",
+  "fecha": "2026-11-29T23:47:48.000Z",
+  "partidos": [
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Eneka Maiz celebra su escaño y los más de 85.000 votos de EH Bildu en Navarra",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/eneka-maiz-celebra-escano-85-000-votos-eh-bildu-navarra-844263-15.html",
+  "fecha": "2026-11-29T23:48:26.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+  "fecha": "2026-11-29T23:48:28.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Feijóo es treu l’espina del 2023 i podrà governar amb Vox",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-pp-eleccions-generals-2026-29n_1_5921719.html",
+  "fecha": "2026-11-29T23:49:41.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Abascal, exultante tras su resultado en las elecciones: «¡Misión cumplida! ¡Se va porque le hemos echado todos juntos!»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/abascal-exultante-tras-resultado-elecciones-mision-cumplida-20261129231806-nt.html",
+  "fecha": "2026-11-29T23:50:03.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Vox marca su récord electoral en la Comunitat y se dobla respecto a las autonómicas",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/vox-marca-record-electoral-comunitat-dobla-respecto-20261129234349-nt.html",
+  "fecha": "2026-11-29T23:50:42.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Desplome histórico del PNV, que se queda en tres escaños y sin grupo parlamentario",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/desplome-historico-pnv-queda-tres-escanos-grupo-20261129233329-nt.html",
+  "fecha": "2026-11-29T23:51:06.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Vox: alegría por \"echar\" a Sánchez y por crecer un 64% hasta los 32.000 votos",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/vox-alegria-echar-sanchez-crecer-64-32-000-votos-844256-15.html",
+  "fecha": "2026-11-29T23:51:50.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PSOE gana las elecciones en Canarias, pero el avance de Vox y Coalición Canaria hacen que se fortalezca la derecha",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/sociedad/psoe-gana-elecciones-canarias-avance-vox-coalicion-canaria-fortalezca-derecha_1_13703567.html",
+  "fecha": "2026-11-29T23:52:12.000Z",
+  "partidos": [
+   "cc",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Juanma Moreno: «El PP gana en las ocho provincias andaluzas en las generales por primera vez en la historia»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/reacciones-pp-andalucia-elecciones-generales-29n-20261130190158-nts.html",
+  "fecha": "2026-11-29T23:52:13.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Feijóo logra la victoria y podrá gobernar en su segundo intento",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696486/feijoo-logra-victoria-millon-votos-mas-podra-gobernar-segundo-intento.html",
+  "fecha": "2026-11-29T23:52:19.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Compromís-Front Valencia logra tres escaños y asegura que irá al Congreso a \"defender a los valencianos de la mayoría del odio\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/compromis-front-valencia-logra-tres-escanos-asegura-que-ira-congreso-defender-los-valencianos-mayoria-odio_7067370_0.html",
+  "fecha": "2026-11-29T23:54:00.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PP logra 23 senadores por nueve del PSOE pese a la alianza progresista",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/pp-logra-senadores-nueve-psoe-pese-alianza-20261130005328-nts.html",
+  "fecha": "2026-11-29T23:54:18.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Canarias es una de las tres comunidades donde gana el PSOE, que consigue seis escaños",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/canarias-tres-comunidades-gana-psoe-seis-escanos_1_13703518.html",
+  "fecha": "2026-11-29T23:55:09.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El Partido Popular celebra una victoria histórica: «Somos el partido que más se parece a Córdoba»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/cordoba/partido-popular-celebra-victoria-historica-partido-parece-20261130005557-nts.html",
+  "fecha": "2026-11-29T23:55:57.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Colau sucumbe ante Sánchez, que fagocita al Frente Amplio y lo condena a la irrelevancia",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/colau-sucumbe-ante-sanchez-fagocita-frente-amplio-20261129234644-nt.html",
+  "fecha": "2026-11-29T23:56:06.000Z",
+  "partidos": [
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Colau queda lluny de Sumar i perd dos terços dels diputats",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/resultats-front-ampli-eleccions-generals-2026-29n_1_5921716.html",
+  "fecha": "2026-11-29T23:57:06.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PSOE, feudo de Morant, se derrumba en Gandia",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/elecciones/generales/psoe-feudo-morant-derrumba-gandia-20261129002619-nt.html",
+  "fecha": "2026-11-30T00:01:02.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Génova baila al ritmo de 'Callaíta' y Feijóo celebra su mudanza a La Moncloa: «No os voy a fallar»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/comparecencia-feijoo-20261129234835-nt.html",
+  "fecha": "2026-11-30T00:02:47.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "PP y Vox logran una mayoría absoluta de 186 escaños para desalojar a Sánchez del poder",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-vox-superan-mayoria-absoluta-escrutado-20261129213327-nt.html",
+  "fecha": "2026-11-30T00:03:33.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Feijóo abre un nuevo ciclo político con el mandato de regenerar España",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/feijoo-abre-nuevo-ciclo-politico-mandato-regenerar-20261129010118-nt.html",
+  "fecha": "2026-11-30T00:03:48.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PP se desquita: gana, gobernará y sigue a distancia de Vox",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-desquita-gana-gobernara-sigue-gran-distancia-20261129010329-nt.html",
+  "fecha": "2026-11-30T00:03:53.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El ‘efecto Albiol’ suma nueve diputados a la victoria del PP",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261130/11696487/efecto-albiol-suma-nueve-diputados-victoria-pp.html",
+  "fecha": "2026-11-30T00:04:07.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "El PP pierde dos diputados en Canarias y queda segunda fuerza tras el PSOE",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/pp-pierde-diputados-canarias-queda-segunda-fuerza_1_13703635.html",
+  "fecha": "2026-11-30T00:06:56.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "Pinchazo del PSN en el Senado y agridulce resultado de la apuesta UPN-PP",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/pinchazo-psn-senado-agridulce-resultado-apuesta-upn-pp-844266-15.html",
+  "fecha": "2026-11-30T00:11:00.000Z",
+  "partidos": [
+   "pp",
+   "upn"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
+ },
+ {
+  "titulo": "PP y Vox ampliarían hasta los 58 escaños su mayoría en Les Corts",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/pp-vox-ampliarian-escanos-mayoria-corts-20261130002010-nt.html",
+  "fecha": "2026-11-30T00:12:20.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-11-30T00:22:43.558Z"
  }
 ]

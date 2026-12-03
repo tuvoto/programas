@@ -957,6 +957,17 @@
   "vista": "2026-12-02T02:46:13.632Z"
  },
  {
+  "titulo": "Rufián pide a Junqueras rescatar a las izquierdas españolas, pero ERC se niega: \"No salvaremos a nadie, sólo a Cataluña. Ya no le funcionó con Podemos\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/02/6b0f1b7de9cf4aa9388b456e.html",
+  "fecha": "2026-12-01T23:58:28.000Z",
+  "partidos": [
+   "erc",
+   "podemos"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
   "titulo": "Frente Obrero duplica sus votos en las elecciones 29N tras la polémica por la confusión de sus papeletas con Frente Amplio",
   "medio": "Las Provincias",
   "url": "https://www.lasprovincias.es/elecciones/generales/frente-obrero-duplica-votos-elecciones-29n-tras-20261201010445-nt.html",
@@ -1026,5 +1037,589 @@
    "psoe"
   ],
   "vista": "2026-12-02T02:46:13.632Z"
+ },
+ {
+  "titulo": "¿Qué papel jugará Compromís en la enésima reformulación de las izquierdas estatales?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/local/valencia/20261202/11698057/que-papel-jugara-compromis-enesima-reformulacion-izquierdas-estatales.html",
+  "fecha": "2026-12-02T04:30:00.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Carles Puigdemont: “Ahora a Cataluña le conviene un gobierno de confrontación nacional”",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-02/carles-puigdemont-ahora-a-cataluna-le-conviene-un-gobierno-de-confrontacion-nacional.html",
+  "fecha": "2026-12-02T04:30:01.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Illa culpa a Junts por la caída de Sánchez y desoye la oferta de diálogo del PP catalán",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261202/11698789/illa-culpa-junts-caida-sanchez-desoye-oferta-dialogo-pp-catalan.html",
+  "fecha": "2026-12-02T09:21:32.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Puigdemont se suma al PNB i demana al PSOE que investeixi Feijóo",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/puigdemont-demana-psoe-faciliti-investidura-feijoo-evitar-vox-pugi_1_5930690.html",
+  "fecha": "2026-12-02T10:10:59.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Sayas (PP) ofrece a UPN un nuevo acuerdo para concurrir juntos a las elecciones forales y municipales de mayo",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/02/sayas-pp-ofrece-upn-nuevo-acuerdo-concurrir-elecciones-forales-municipales-mayo-844511-15.html",
+  "fecha": "2026-12-02T10:29:31.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Puigdemont proposa confrontació, també amb Aliança",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/analisi/puigdemont-proposa-confrontacio-tambe-alianca_7_5930784.html",
+  "fecha": "2026-12-02T11:18:03.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Puigdemont insta al PSOE a abstenerse para que gobierne el PP y pide un Ejecutivo de «confrontación nacional» en Cataluña",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/puigdemont-insta-psoe-abstenerse-gobierne-pp-pide-20261202115031-ntrc.html",
+  "fecha": "2026-12-02T11:26:45.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Las elecciones en el País Vasco en 8 claves: Del auge de Bildu a la pujanza del PP entre las rentas altas",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/local/paisvasco/20261202/11698974/elecciones-pais-vasco-8-claves-auge-bildu-pujanza-pp-rentas-altas.html",
+  "fecha": "2026-12-02T12:23:09.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Educación niega que segregue a los alumnos con necesidades con las aulas senda, pero el BNG las califica de «guetos»",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/educacion/2026/12/02/educacion-niega-segregue-alumnos-necesidades-aulas-senda-bng-califica-guetos/00031796215065550924271.htm",
+  "fecha": "2026-12-02T13:09:00.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/nuevo-partido-ele-replica-otegi-terminado-tiempos-20261202161919-nt.html",
+  "fecha": "2026-12-02T15:19:20.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El PP vasco se lanza a por el votante descontento del PNV para ganar en mayo en Vitoria y Getxo",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-vasco-lanza-votante-descontento-pnv-ganar-20261202135426-nt.html",
+  "fecha": "2026-12-02T16:03:39.000Z",
+  "partidos": [
+   "pnv",
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Es falso que se haya ha producido una \"agresión homófoba frente a la sede de Vox en Madrid la noche electoral\" del 29N",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/es-falso-que-se-haya-ha-producido-una-agresion-homofoba-frente-sede-vox-madrid-noche-electoral-29n_7068828_0.html",
+  "fecha": "2026-12-02T16:08:43.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Vox deja atrás sus ausencias en actos institucionales anticipando \"el desalojo\" de Sánchez de La Moncloa: estará en el Día de la Constitución cinco años después",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b1041de21efa0b3578b4571.html",
+  "fecha": "2026-12-02T16:09:19.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Adelante Andalucía y Chunta descartan ir a la cumbre de las izquierdas de Otegi y los partidos del Frente Amplio dudan",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/02/6b10087621efa03c538b4576.html",
+  "fecha": "2026-12-02T16:56:37.000Z",
+  "partidos": [
+   "adelante",
+   "bildu",
+   "frente-amplio"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Un juzgado investiga al alcalde de La Vila Joiosa, del PP, y tres ediles por fraccionamiento de contratos",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/juzgado-investiga-alcalde-vila-joiosa-pp-tres-ediles-fraccionamiento-contratos_1_13712126.html",
+  "fecha": "2026-12-02T17:03:47.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Vox advierte de que no habrá \"impunidad\" para Sánchez tras la petición de investigación de la UCO: \"Hay que llegar hasta el final\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/vox-advierte-que-no-habra-impunidad-para-sanchez-tras-peticion-investigacion-uco-hay-que-llegar-hasta-final_7068827_0.html",
+  "fecha": "2026-12-02T17:03:52.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Primer xoc entre Vox i la patronal per la immigració: què els separa?",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/xoc-vox-patronal-immigracio-separa_1_5930782.html",
+  "fecha": "2026-12-02T17:05:18.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Vox vuelve a los actos institucionales de Estado y se estrenará este domingo en el Día de la Constitución",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/vox-vuelve-actos-institucionales-estado-estrenara-domingo-20261202181416-ntrc.html",
+  "fecha": "2026-12-02T17:15:37.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Vox reprocha a Garamendi que quiera inmigrantes para que los salarios “no suban jamás”",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261202/11699277/vox-reprocha-garamendi-quiera-inmigrantes-salarios-suban.html",
+  "fecha": "2026-12-02T17:17:55.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Els inspectors d’Hisenda demanen al nou govern que “eviti la fractura” de l’Agència Tributària del PSOE i ERC",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/economia/comptes-publics/inspectors-d-hisenda-demanen-nou-govern-eviti-fractura-l-agencia-tributaria-psoe-erc_1_5931197.html",
+  "fecha": "2026-12-02T17:30:14.000Z",
+  "partidos": [
+   "erc"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/02/6b1023f0fdddff2d188b45b5.html",
+  "fecha": "2026-12-02T17:36:34.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El PP reacciona al informe de la UCO: «No habrá amnistía para Pedro Sánchez»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-reacciona-informe-uco-aminstia-pedro-sanchez-20261202143603-ntrc.html",
+  "fecha": "2026-12-02T17:57:27.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Adelante Andalucía y la Chunta se suman al PNV en su plantón a la cumbre soberanista de Bildu",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/adelante-andalucia-suma-pnv-planton-bildu-cumbre-20261202132242-nt.html",
+  "fecha": "2026-12-02T18:00:13.000Z",
+  "partidos": [
+   "adelante",
+   "bildu",
+   "pnv"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Vox ve indicios suficientes para investigar si Sánchez dirigió las \"cloacas\" del PSOE \"directamente desde Moncloa\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-vox-ve-indicios-suficientes-investigar-si-sanchez-dirigio-cloacas-psoe-directamente-moncloa-20261202193347.html",
+  "fecha": "2026-12-02T18:33:47.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Más de 100.000 personas en Canarias, pendientes del futuro del Ingreso Mínimo Vital ante los planes de PP y Vox",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/sociedad/100-000-canarios-pendientes-futuro-ingreso-minimo-vital-planes-pp-vox_1_13711833.html",
+  "fecha": "2026-12-02T19:11:35.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Mañueco emplaza al PP a «apuntalar» la victoria del 29N y «rematar la faena» con las municipales de mayo",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-leon/manueco-emplaza-pp-apuntalar-victoria-29n-rematar-20261202153522-nt.html",
+  "fecha": "2026-12-02T21:00:09.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "\"La Transición para jóvenes\", tras la victoria electoral de VOX",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/transicion-para-jovenes-tras-victoria-electoral-vox_7068949_0.html",
+  "fecha": "2026-12-02T21:07:38.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Última hora de la dimisión de Pedro Sánchez tras los resultados de las elecciones, en directo: ganador, escaños de PP, PSOE, Vox, Frente Amplio, última hora del 29N en España hoy",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/resultados-elecciones-generales-2026-directo-ganador-escanos-20261130082414-di.html",
+  "fecha": "2026-12-02T21:12:20.000Z",
+  "partidos": [
+   "frente-amplio",
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Los acuerdos de PP y Vox en las comunidades que dan pistas sobre la negociación de la investidura de Feijóo",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/acuerdos-pp-vox-comunidades-dan-pistas-negociacion-investidura-feijoo_1_13707647.html",
+  "fecha": "2026-12-02T21:47:10.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "La UCO apunta a Pedro Sánchez y se topa con las cloacas del PP que siguen impunes",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/uco-apunta-pedro-sanchez-topa-cloacas-pp-siguen-impunes_129_13712350.html",
+  "fecha": "2026-12-02T21:47:10.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El agujero de la derecha en el cinturón rojo de Barcelona: “No sé cómo se llama el de Vox, yo sólo quería echar al perro'”",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/catalunya/agujero-derecha-cinturon-rojo-barcelona-no-llama-vox-queria-echar-perro_1_13710344.html",
+  "fecha": "2026-12-02T21:47:12.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El PP se volcará en Cataluña, clave para lograr la mayoría y la gran opción para expandirse",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/02/6b1062f4fdddffd34e8b459b.html",
+  "fecha": "2026-12-02T21:56:11.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
+  "fecha": "2026-12-02T21:56:28.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El futuro judicial de Sánchez, condicionado por el aforamiento y los testimonios de Cerdán, la 'fontanera' del PSOE y Dolset",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/02/6b106063fdddff9f4b8b4582.html",
+  "fecha": "2026-12-02T21:56:38.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Armengol presidirá la gestora del PSOE, con Torró como coordinadora",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/via-armengol-impone-gestora-psoe-torro-coordinadora-20261202191134-nt.html",
+  "fecha": "2026-12-02T21:56:50.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Baldoví tiene miedo a Vox, no a Otegi",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/opinion/pablo-salazar-baldovi-miedo-vox-otegi-20261203232215-nt.html",
+  "fecha": "2026-12-02T22:22:15.000Z",
+  "partidos": [
+   "bildu",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "La toledana Irene Sánchez-Escribano debuta este domingo en el maratón de Valencia",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/toledana-irene-sanchezescribano-debuta-domingo-maraton-valencia-20261202232454-nt.html",
+  "fecha": "2026-12-02T22:24:55.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "La cloaca organizó una \"campaña coordinada\" para publicar \"determinada información\" en medios afines al PSOE",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/03/6b106385fdddff79198b4579.html",
+  "fecha": "2026-12-02T23:00:08.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Se desinfla la cumbre de Otegi para crear un \"bloque\" de las izquierdas y eso descarga de presión al Frente Amplio",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/03/6b106277e4d4d8d66b8b45aa.html",
+  "fecha": "2026-12-02T23:00:10.000Z",
+  "partidos": [
+   "bildu",
+   "frente-amplio"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El independentismo pierde la llave de la gobernabilidad de España tras ocho años debilitando al Estado con Sánchez",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/03/6b10634ce9cf4a0b3a8b458e.html",
+  "fecha": "2026-12-02T23:00:11.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El Carmen, el bastión de Compromís en Valencia: «somos un barrio activista»",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/valencia-ciudad/carmen-bastion-compromis-valencia-barrio-activista-20261203000118-nt.html",
+  "fecha": "2026-12-02T23:01:19.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El muro de Otegi",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/muro-otegi-20261202000410-nt.html",
+  "fecha": "2026-12-02T23:04:10.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El castigo de los deslindes: el PSOE sólo es el más votado en 10 de los 60 municipios costeros valencianos",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/castigo-deslindes-psoe-solo-votado-municipios-costeros-20261202000357-nt.html",
+  "fecha": "2026-12-02T23:04:17.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "La UCO da el pistoletazo de salida para llevar a Sánchez ante los tribunales",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261203/11699360/uco-da-pistoletazo-salida-llevar-sanchez-tribunales.html",
+  "fecha": "2026-12-02T23:05:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Armengol presidirá la gestora del PSOE tras un primer pacto interno",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/francina-armengol-presidira-gestora-psoe-20261202223953-ntrc.html",
+  "fecha": "2026-12-02T23:16:32.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Ayuso desvela si le gustaría ser ministra del nuevo Gobierno y lanza una petición a Feijóo: «Por España doy mi vida»",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/culturas/tv/ayuso-desvela-gustaria-ministra-espana-lanza-peticion-20261202222110-nt.html",
+  "fecha": "2026-12-02T23:36:20.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Bildu valida gratis los Presupuestos de PNV y PSE que trataba de tumbar 24 horas antes",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/bildu-abstendra-gratis-presupuestos-pnv-pse-gobierno-20261202123550-nt.html",
+  "fecha": "2026-12-03T00:00:31.000Z",
+  "partidos": [
+   "bildu",
+   "pnv"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Los valencianos en los que puede pensar Feijóo para su Gobierno",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/valencianos-puede-pensar-feijoo-gobierno-20261202011958-nt.html",
+  "fecha": "2026-12-03T00:21:07.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Ayuso, sobre si sería ministra: «Por España doy mi vida, pero rogaría a Feijóo que no me pidiera nada»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/madrid/ayuso-sobre-ministra-espana-doy-vida-rogaria-20261202230155-nt.html",
+  "fecha": "2026-12-03T00:34:42.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Las fuerzas de seguridad rastrean mensajes desde Marruecos para votar al PSOE en Melilla",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/fuerzas-seguridad-rastrean-mensajes-marruecos-votar-psoe-20261203013849-nt.html",
+  "fecha": "2026-12-03T00:39:12.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Los ocho polémicos años de Tezanos en el CIS: tildó de «fanfarronería trumpista» las encuestas que vaticinaban una mayoría de PP y Vox",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/tezanos-sigue-pasos-sanchez-dimite-tras-ocho-20261203013902-nt.html",
+  "fecha": "2026-12-03T00:39:45.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "PP y Vox prevén iniciar la negociación del programa de Gobierno esta semana",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-vox-preven-arrancar-negociacion-programa-gobierno-20261203013913-nt.html",
+  "fecha": "2026-12-03T00:40:08.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "El 'caso cloacas' o cómo se intentaron parar las investigaciones contra Pedro Sánchez",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/cloacas-intentaron-parar-investigaciones-pedro-sanchez-20261203013954-nt.html",
+  "fecha": "2026-12-03T00:40:09.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Sánchez vio venir su imputación y «no caerá en el error de Ábalos»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/sanchez-dimitio-caer-error-abalos-20261202013959-nt.html",
+  "fecha": "2026-12-03T00:40:21.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Cerdán eliminó mensajes con Sánchez una semana antes del informe de la UCO que le llevó a prisión",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/cerdan-elimino-mensajes-sanchez-semana-informe-uco-20261203014010-nt.html",
+  "fecha": "2026-12-03T00:40:50.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Page desvincula la dimisión de Sánchez del informe de la UCO y teme que aflore más corrupción",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/page-desvincula-dimision-sanchez-informe-uco-teme-20261203020640-nt.html",
+  "fecha": "2026-12-03T01:30:41.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
+ },
+ {
+  "titulo": "Page evita descartarse para liderar el PSOE y rechaza el modelo del «puto amo»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/page-evita-descartarse-liderar-psoe-rechaza-modelo-20261202011056-nt.html",
+  "fecha": "2026-12-03T01:47:27.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-03T02:28:45.856Z"
  }
 ]

@@ -1059,6 +1059,16 @@
   "vista": "2026-12-03T02:28:45.856Z"
  },
  {
+  "titulo": "El PSOE li pren un escó al BNG a la Corunya gràcies al vot exterior",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/govern-espanya-eleccions-generals-2026_6_5930541.html",
+  "fecha": "2026-12-02T07:22:58.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
   "titulo": "Illa culpa a Junts por la caída de Sánchez y desoye la oferta de diálogo del PP catalán",
   "medio": "La Vanguardia",
   "url": "https://www.lavanguardia.com/politica/20261202/11698789/illa-culpa-junts-caida-sanchez-desoye-oferta-dialogo-pp-catalan.html",
@@ -2145,6 +2155,16 @@
   "vista": "2026-12-04T14:56:20.230Z"
  },
  {
+  "titulo": "Última hora del voto CERA, en directo | El PSOE arrebata el último escaño de A Coruña al BNG y va ganando al PP en el recuento de votos en la mayoría de provincias escrutadas",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/directo-recuento-voto-cera-exterior-ultima-hora-junta-electoral_7069023_6.html",
+  "fecha": "2026-12-04T09:08:46.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
   "titulo": "El partido de Ada Colau acudirá a la cumbre de Otegi para crear un bloque de las izquierdas contra el futuro Gobierno de PP y Vox",
   "medio": "El Mundo",
   "url": "https://www.elmundo.es/espana/2026/12/04/6b128711e9cf4a26128b4582.html",
@@ -2224,7 +2244,9 @@
   "url": "https://www.elcorreo.com/politica/vox-retiene-escano-jugaba-pp-tras-recuento-20261204132511-ntrc.html",
   "fecha": "2026-12-04T12:26:05.000Z",
   "partidos": [
+   "bng",
    "pp",
+   "psoe",
    "vox"
   ],
   "vista": "2026-12-04T14:56:20.230Z"
@@ -2299,6 +2321,16 @@
    "podemos"
   ],
   "vista": "2026-12-04T14:56:20.230Z"
+ },
+ {
+  "titulo": "Belarra deja el liderazgo de Podemos y convoca una asamblea para renovar al partido en marzo",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-04/belarra-deja-el-liderazgo-de-podemos-y-convoca-una-asamblea-para-renovar-al-partido-en-marzo_4478980/",
+  "fecha": "2026-12-04T12:47:00.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
  },
  {
   "titulo": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
@@ -2630,5 +2662,235 @@
    "vox"
   ],
   "vista": "2026-12-04T14:56:20.230Z"
+ },
+ {
+  "titulo": "Marta Sánchez aplaza su concierto en Gran Canaria por una afección respiratoria: nueva fecha y devolución de entradas",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/cultura/musica/marta-sanchez-aplaza-concierto-gran-canaria-afeccion-20261204153017-nt.html",
+  "fecha": "2026-12-04T14:34:55.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Nueva Canarias solicita al Parlamento que permita debatir y tramitar su ley de vivienda frente al veto del Gobierno canario",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/nueva-canarias-solicita-parlamento-permita-debatir-tramitar-ley-vivienda-frente-veto-gobierno-canario_1_13717728.html",
+  "fecha": "2026-12-04T15:20:23.000Z",
+  "partidos": [
+   "upc"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El alcalde Jácome tilda de \"puteros\" al PSOE y de \"etarras de mierda\" al BNG y ambos grupos abandonan el pleno en Ourense",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/alcalde-jacome-tilda-puteros-psoe-etarras-mierda-bng-grupos-abandonan-pleno-ourense_1_13717769.html",
+  "fecha": "2026-12-04T15:36:07.000Z",
+  "partidos": [
+   "bng",
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El alcalde de Orense llama «puteros» al PSOE y «etarras de mierda» al BNG",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/alcalde-orense-llama-puteros-psoe-etarras-mierda-20261204164139-ntrc.html",
+  "fecha": "2026-12-04T15:41:39.000Z",
+  "partidos": [
+   "bng",
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE denuncia el envío \"por error\" de más de 350 votos CERA de A Coruña a Ourense y pide medidas para su custodia",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/psoe-denuncia-envio-error-350-votos-cera-coruna-ourense-pide-medidas-custodia_1_13718022.html",
+  "fecha": "2026-12-04T16:39:45.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE se conjura para ensayar una transición tranquila sin Sánchez",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/psoe-conjura-ensayar-transicion-tranquila-sanchez-20261204183051-ntrc.html",
+  "fecha": "2026-12-04T17:30:53.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PP y el BNG acuerdan la renovación de la CSAG después de un año y medio en funciones",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/05/pp-bng-acuerdan-renovacion-csag-despues-ano-medio-funciones/0003_202612G5P16991.htm",
+  "fecha": "2026-12-04T18:23:00.000Z",
+  "partidos": [
+   "bng",
+   "pp"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Un consejero del Tribunal de Cuentas rechaza el suspenso a Vox y cree que se le ha examinado más que al resto",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-consejero-tribunal-cuentas-rechaza-suspenso-vox-cree-le-examinado-mas-resto-20261204192737.html",
+  "fecha": "2026-12-04T18:27:37.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Iglesias califica a Ione Belarra como \"la mejor secretaria general\" de Podemos\" y le brinda apoyo: \"Contigo, donde sea\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/iglesias-califica-ione-belarra-como-mejor-secretaria-general-podemos-le-brinda-apoyo-contigo-donde-sea_7070038_0.html",
+  "fecha": "2026-12-04T18:29:13.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Santiago Abascal no irá a los actos del Día de la Constitución en el Congreso para no coincidir con Pedro Sánchez",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/santiago-abascal-no-ira-los-actos-dia-constitucion-congreso-para-no-coincidir-con-pedro-sanchez_7070040_0.html",
+  "fecha": "2026-12-04T18:33:14.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Vox mantiene su segundo diputado en Almería tras el escrutinio del voto extranjero",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/almeria/vox-mantiene-segundo-diputado-almeria-tras-escrutinio-20261204191852-nts.html",
+  "fecha": "2026-12-04T18:36:52.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "La manipulació televisiva al servei de Feijóo",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/media/manipulacio-televisiva-servei-feijoo_129_5933735.html",
+  "fecha": "2026-12-04T18:54:39.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261204/11701334/vox-conserva-escano-almeria-amenazaba-pp-voto-exterior.html",
+  "fecha": "2026-12-04T19:17:02.000Z",
+  "partidos": [
+   "bng",
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE se impone en el voto CERA en Burgos y Vox no logra diputado",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-leon/psoe-impone-voto-cera-burgos-vox-logra-20261204204300-nt.html",
+  "fecha": "2026-12-04T19:43:01.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Abascal se ausentará del Día de la Constitución y evitará la imagen con Feijóo y Sánchez",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/vox-regresa-institucionalidad-dia-constitucion-congreso-20261205203858-nt.html",
+  "fecha": "2026-12-04T20:09:56.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE gana el voto CERA en Valencia sin cambios en el reparto de escaños",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/comunidad-valenciana/psoe-gana-voto-cera-valencia-cambios-reparto-20261204213137-nt.html",
+  "fecha": "2026-12-04T20:31:38.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE mete en la Gestora a la dirigente de Melilla que indujo el voto de los musulmanes a su hermano",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/psoe-mete-gestora-dirigente-melilla-indujo-voto-20261204113824-nt.html",
+  "fecha": "2026-12-04T20:45:03.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE aparca el choque interno con una gestora de consenso en la que Torró blinda su poder orgánico",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/psoe-aparca-choque-interno-gestora-consenso-torro-blinda-organico_1_13717380.html",
+  "fecha": "2026-12-04T21:14:49.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE arrebata al BNG el último escaño de A Coruña tras el recuento del voto CERA",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/elecciones-29n/2026/12/04/psoe-arrebata-bng-ultimo-escano-coruna-tras-recuento-voto-cera/00031796413743954996827.htm",
+  "fecha": "2026-12-04T21:34:00.000Z",
+  "partidos": [
+   "bng",
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El voto CERA da al PSdeG el octavo diputado por A Coruña, que le arrebata al BNG",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/galicia/voto-cera-psdeg-octavo-diputado-coruna-arrebata-20261204223357-nt.html",
+  "fecha": "2026-12-04T21:34:10.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
+  "fecha": "2026-12-04T21:45:00.000Z",
+  "partidos": [
+   "bng",
+   "psoe"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Vox se reorganiza en València tras echar a Badenas: cesa a los asesores que allanaron el Sindicato de Estudiantes y devolverá dinero al Ayuntamiento",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/politica/vox-reorganiza-valencia-echar-badenas-cesa-asesores-allanaron-sindicato-estudiantes-devolvera-dinero-ayuntamiento_1_13717455.html",
+  "fecha": "2026-12-04T22:01:50.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-04T22:32:55.997Z"
  }
 ]

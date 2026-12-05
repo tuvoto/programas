@@ -2794,7 +2794,9 @@
   "fecha": "2026-12-04T19:17:02.000Z",
   "partidos": [
    "bng",
-   "psoe"
+   "pp",
+   "psoe",
+   "vox"
   ],
   "vista": "2026-12-04T22:32:55.997Z"
  },
@@ -2884,6 +2886,26 @@
   "vista": "2026-12-04T22:32:55.997Z"
  },
  {
+  "titulo": "Los Manolos, los dos amigos de Feijóo de su aldea: \"Iremos a verlo a Moncloa\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/04/6b131e36e85ece7f138b4580.html",
+  "fecha": "2026-12-04T21:45:29.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
+  "fecha": "2026-12-04T21:58:56.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
   "titulo": "Vox se reorganiza en València tras echar a Badenas: cesa a los asesores que allanaron el Sindicato de Estudiantes y devolverá dinero al Ayuntamiento",
   "medio": "elDiario.es Comunitat Valenciana",
   "url": "https://www.eldiario.es/comunitat-valenciana/politica/vox-reorganiza-valencia-echar-badenas-cesa-asesores-allanaron-sindicato-estudiantes-devolvera-dinero-ayuntamiento_1_13717455.html",
@@ -2892,5 +2914,259 @@
    "vox"
   ],
   "vista": "2026-12-04T22:32:55.997Z"
+ },
+ {
+  "titulo": "Presidente Feijóo",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/joseba-arruti-presidente-feijoo-20261204184126-nt.html",
+  "fecha": "2026-12-04T23:02:12.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Feijóo engrasará la relación con Zarzuela tras ocho años de fría cohabitación con Sánchez",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/feijoo-engrasara-relacion-zarzuela-tras-ocho-anos-20261205000440-ntrc.html",
+  "fecha": "2026-12-04T23:04:40.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "¿Adiós a los “arrumacos” entre Orriols y Vox?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261205/11701295/adios-arrumacos-orriols-vox.html",
+  "fecha": "2026-12-04T23:05:00.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PNV busca recuperar autonomía y redefinir su proyecto en clave vasca",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pnv-busca-recuperar-autonomia-redefinir-proyecto-clave-20261204001107-nt.html",
+  "fecha": "2026-12-04T23:11:08.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Así pretende Feijóo cambiar RTVE tras ganar las elecciones: un decreto ley para destituir a José Pablo López",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/culturas/tv/pretende-feijoo-cambiar-rtve-tras-ganar-elecciones-20261202003937-nt.html",
+  "fecha": "2026-12-04T23:39:38.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PP recela de la colaboración de l'Eliana en la investigación del título falso de su exalcalde",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/pp-recela-colaboracion-leliana-investigacion-titulo-falso-20261204005416-nt.html",
+  "fecha": "2026-12-04T23:54:29.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Bernabé perdió 9 de cada 10 votos que se dejó el PSOE en la Comunitat Valenciana en las elecciones del 29-N",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/bernabe-perdio-votos-dejo-psoe-comunitat-valenciana-20261204005625-nt.html",
+  "fecha": "2026-12-04T23:56:25.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Cerdán intentó desacreditar el sistema de escuchas de las saunas del suegro de Pedro Sánchez",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/cerdan-consulto-mandos-policiales-sistema-escuchas-utilizado-20261205012327-nt.html",
+  "fecha": "2026-12-05T00:24:31.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PNV de Esteban entra en parálisis tras la debacle del 29N",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pais-vasco/pnv-esteban-entra-paralisis-tras-debacle-electoral-20261205012718-nt.html",
+  "fecha": "2026-12-05T00:27:18.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Pablo Sánchez, vocalista de La Raíz: «Antes tenía pavor a la muerte y con el cáncer se ha diluido un poquito»",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/culturas/libros/pablo-sanchez-vocalista-raiz-20261205202326-nt.html",
+  "fecha": "2026-12-05T00:27:38.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PP sopesa recurrir por la vía penal la «compra de votos» en Melilla",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
+  "fecha": "2026-12-05T00:29:45.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Dirigentes del PSOE se autodescartan para relevar a Sánchez sin que nadie les haya pedido dar el paso",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/dirigentes-psoe-autodescartan-relevar-sanchez-pedido-dar-20261204012850-nt.html",
+  "fecha": "2026-12-05T00:31:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "La sombra de Bolaños crece en las 'cloacas' del PSOE: la UCO ya apunta a su «participación» en la trama",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/sombra-bolanos-crece-cloacas-psoe-uco-apunta-20261204014129-nt.html",
+  "fecha": "2026-12-05T00:42:23.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "La oposición divisa grietas en el PSOE de A Coruña tras la ausencia de dos ediles en un debate plenario",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/05/oposicion-divisa-grietas-psoe-corunes-tras-ausencia-dos-ediles-debate-plenario/0003_202612G5P12993.htm",
+  "fecha": "2026-12-05T04:00:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PSOE busca una tregua en la era del ‘postsanchismo’",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
+  "fecha": "2026-12-05T04:30:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+  "fecha": "2026-12-05T04:30:01.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "PP y Vox definen las bases para iniciar la negociación y pactar el nuevo Gobierno",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261205/11701250/pp-vox-definen-bases-iniciar-negociacion-pactar-nuevo-gobierno.html",
+  "fecha": "2026-12-05T05:00:00.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PSOE activa hoy una gestora plural que pilotará la transición tras Sánchez",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261205/11701286/psoe-activa-hoy-gestora-plural-pilotara-transicion-sanchez.html",
+  "fecha": "2026-12-05T05:00:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "La política vasca ante un nuevo ciclo: el pulso entre el PNV y EH Bildu tras la era Sánchez",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261205/11701330/politica-vasca-nuevo-ciclo-pulso-pnv-eh-bildu-sanchez.html",
+  "fecha": "2026-12-05T05:00:00.000Z",
+  "partidos": [
+   "bildu",
+   "pnv",
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Una magistrada del Constitucional premiada por el PSOE vació las condenas a Chaves y Griñán en el caso ERE",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/jueza-constitucional-multipremiada-psoe-vacio-condenas-chaves-20261205070826-nts.html",
+  "fecha": "2026-12-05T06:08:26.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "PSOE y Adelante pelean por liderar una oposición aún más crispada en Andalucía",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/psoe-adelante-pelean-liderar-oposicion-crispada-andalucia-20261205113004-nts.html",
+  "fecha": "2026-12-05T06:11:20.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PSOE pone en marcha el proceso que busca superar el hiperliderazgo de Sánchez entre divisiones internas por la sucesión",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-pone-marcha-proceso-que-busca-superar-hiperliderazgo-sanchez-entre-divisiones-internas-por-sucesion_7069939_0.html",
+  "fecha": "2026-12-05T06:36:43.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "El PSOE dispara el voto CERA: así van los resultados y el recuento del voto extranjero más abultado de la historia",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-dispara-voto-cera-asi-van-resultados-recuento-voto-extranjero-mas-abultado-historia_7070069_0.html",
+  "fecha": "2026-12-05T06:40:10.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Del adiós de Irene Montero a la renuncia de Ione Belarra: la semana que ha sacudido los cimientos de Podemos tras el batacazo el 29N",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/adios-irene-montero-renuncia-ione-belarra-semana-que-ha-sacudido-los-cimientos-podemos-tras-batacazo-29n_7070010_0.html",
+  "fecha": "2026-12-05T06:44:11.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
+ },
+ {
+  "titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html",
+  "fecha": "2026-12-05T07:20:28.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-05T07:55:18.870Z"
  }
 ]

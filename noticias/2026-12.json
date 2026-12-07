@@ -2875,6 +2875,16 @@
   "vista": "2026-12-04T22:32:55.997Z"
  },
  {
+  "titulo": "El PSOE le arrebata al BNG el último diputado por A Coruña con el recuento del voto CERA",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/psoe-arrebata-bng-ultimo-diputado-coruna-recuento-voto-cera_1_13718572.html",
+  "fecha": "2026-12-04T21:38:08.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
   "titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
   "medio": "El Confidencial",
   "url": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
@@ -4405,6 +4415,16 @@
   "vista": "2026-12-07T00:18:35.883Z"
  },
  {
+  "titulo": "El PSOE se entrega a una \"dirección política\" para evitar \"navajazos\" tras la dimisión fulminante de Sánchez",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/07/6b159d40e4d4d846268b4592.html",
+  "fecha": "2026-12-06T23:53:07.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
   "titulo": "Armengol hará una gira por las federaciones del PSOE para evitar «navajazos»",
   "medio": "ABC",
   "url": "https://www.abc.es/espana/armengol-hara-gira-federaciones-psoe-evitar-navajazos-20261207005704-nt.html",
@@ -4413,5 +4433,402 @@
    "psoe"
   ],
   "vista": "2026-12-07T00:18:35.883Z"
+ },
+ {
+  "titulo": "Pedro Sánchez y lo valenciano: ocho años de una relación distante",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/podcast/la-redaccion/pedro-sanchez-valenciano-ocho-anos-relacion-distante-20261206005620-aud.html",
+  "fecha": "2026-12-06T23:57:14.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Las municipales y el fracaso del Frente Amplio complican la supervivencia de la marca",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-07/las-municipales-y-el-fracaso-del-frente-amplio-complican-la-supervivencia-de-la-marca_4478740/",
+  "fecha": "2026-12-07T04:00:00.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El PSOE se queda con el legado legislativo de Sánchez",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
+  "fecha": "2026-12-07T04:30:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Coalición Canaria no es necesaria para investir a Feijóo, pero no tendrá problema en votarle: así de variado ha sido su papel en el Congreso",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/coalicion-canaria-no-necesaria-investir-feijoo-no-tendra-problema-votarle-variado-sido-papel-congreso_1_13718867.html",
+  "fecha": "2026-12-07T05:31:12.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Les patates calentes que tindrà el PSOE als tribunals durant la transició",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/patates-calentes-tindra-psoe-als-tribunals-durant-transicio_1_5933087.html",
+  "fecha": "2026-12-07T06:00:17.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Feijóo aprieta para que Vox entre en el Gobierno y acelera con Abascal un pacto de programa",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/feijoo-aprieta-para-que-vox-entre-gobierno-acelera-con-abascal-un-pacto-programa-para-cerrarlo-este-mes_7070362_0.html",
+  "fecha": "2026-12-07T06:40:58.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El PSOE idea una gestora política que armará la oposición a Feijóo",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-idea-una-gestora-politica-que-armara-oposicion-feijoo-ve-dificil-hallar-un-lider-consenso-para-evitar-primarias_7070367_0.html",
+  "fecha": "2026-12-07T06:41:22.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Dominio conservador y repartos geográficos: por qué Sánchez también tiene la puerta cerrada en la UE",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/internacional/dominio-conservador-rencillas-repartos-geograficos-por-que-sanchez-tambien-tiene-puerta-cerrada-un-cargo-ue_7068531_0.html",
+  "fecha": "2026-12-07T06:41:43.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox impulsarán una comisión de investigación en el Congreso sobre las garantías del sistema electoral",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html",
+  "fecha": "2026-12-07T09:18:55.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox cuestionan el sistema electoral y pactan una investigación en el Congreso",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
+  "fecha": "2026-12-07T09:23:13.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Quique Sánchez Flores, en el ojo del huracán más rosa",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/revista-valencia/quique-sanchez-flores-ojo-huracan-rosa-20261205010930-nt.html",
+  "fecha": "2026-12-07T09:30:57.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Primer acord del PP i Vox: una comissió d’investigació sobre “possibles irregularitats” del 29-N",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/eleccions-generals/acord-pp-vox-comissio-d-investigacio-possibles-irregularitats-29-n_1_5935683.html",
+  "fecha": "2026-12-07T09:32:18.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+  "fecha": "2026-12-07T09:38:48.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox acuerdan impugnar el resultado del 29N en Melilla e impulsar una comisión de investigación sobre las garantías electorales",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-vox-acuerdan-impugnar-resultado-29n-melilla-impulsar-una-comision-investigacion-sobre-las-garantias-electorales_7070478_0.html",
+  "fecha": "2026-12-07T09:39:19.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+  "fecha": "2026-12-07T09:57:45.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "De Tarradellas a Puigdemont, un altre president torna de l’exili",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/analisi/tarradellas-puigdemont-president-torna-l-exili_1_5935738.html",
+  "fecha": "2026-12-07T10:55:03.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Le Pen, Meloni i Abascal dissenyen la seva Europa",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/internacional/europa/le-pen-meloni-abascal-dissenyen-seva-europa_1_5935684.html",
+  "fecha": "2026-12-07T10:59:53.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Feijóo envía 93 peticiones a Sánchez para un traspaso \"eficaz\": no más nombramientos ni indultos y examinar a fondo las cuentas",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/feijoo-hace-93-peticiones-sanchez-para-un-traspaso-eficaz-no-mas-nombramientos-ni-indultos-examinar-fondo-las-cuentas_7070496_0.html",
+  "fecha": "2026-12-07T11:07:36.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Document de peticions del PP per al traspàs de poder del PSOE",
+  "medio": "Ara",
+  "url": "https://static1.ara.cat/ara/public/content/file/original/2026/1207/11/solicitudes-traspaso-de-poderes.pdf",
+  "fecha": "2026-12-07T11:14:44.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Moncloa advierte a Feijóo de que no aceptará que «recorte de forma arbitraria» sus competencias en funciones",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/moncloa-advierte-feijoo-aceptara-recorte-forma-arbitraria-20261207120440-nt.html",
+  "fecha": "2026-12-07T11:18:28.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El Gobierno en funciones responde a Feijóo que no aceptará \"peticiones ilegales o insidiosas\" en el traspaso de poderes",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/gobierno-funciones-responde-feijoo-que-no-aceptara-peticiones-ilegales-insidiosas-traspaso-poderes_7070503_0.html",
+  "fecha": "2026-12-07T11:27:37.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
+  "fecha": "2026-12-07T11:28:27.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Page defiende las garantías del sistema electoral frente a la comisión de investigación de PP y Vox",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/page-defiende-garantias-sistema-electoral-frente-comision-20261207122834-nt.html",
+  "fecha": "2026-12-07T11:28:35.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El truc de Feijóo perquè li comprin l’argumentari",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/media/truc-feijoo-perque-li-comprin-l-argumentari_129_5935797.html",
+  "fecha": "2026-12-07T11:37:36.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Vox pedirá una comisión de investigación en las Cortes para esclarecer el origen del patrimonio de Bono",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/vox-pedira-comision-investigacion-cortes-esclarecer-origen-20261207125051-nt.html",
+  "fecha": "2026-12-07T11:50:51.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Marlaska renuncia a recoger su acta de diputado del PSOE por Madrid tras la derrota de Sánchez el 29N",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-marlaska-renuncia-recoger-acta-diputado-psoe-madrid-derrota-sanchez-29n-20261207130251.html",
+  "fecha": "2026-12-07T12:02:51.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+  "fecha": "2026-12-07T12:02:52.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Page exigirá a Feijóo resolver la financiación autonómica en 2027: \"Le voy a pedir las mismas cosas que a Sánchez\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/page-exigira-feijoo-resolver-financiacion-autonomica-2027-le-voy-pedir-las-mismas-cosas-que-sanchez_7070512_0.html",
+  "fecha": "2026-12-07T12:07:01.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Las claves de las exigencias del PP al Gobierno en funciones para el traspaso de poderes",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/claves-exigencias-pp-gobierno-funciones-traspaso-poderes-20261207124619-ntrc.html",
+  "fecha": "2026-12-07T12:15:06.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Nuevo ataque contra el PP en Barakaldo: «Gora eta. Muerte a la derecha»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/nuevo-ataque-pp-barakaldo-gora-eta-muerte-20261207133026-nt.html",
+  "fecha": "2026-12-07T12:30:26.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
+  "fecha": "2026-12-07T12:42:49.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "El PP publica el documento íntegro con sus 93 exigencias para el traspaso de poderes tras acusar a Moncloa de filtrarlo",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+  "fecha": "2026-12-07T12:44:13.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Juanma Moreno urge a Vox a «asumir corresponsabilidad» para entrar en el Gobierno» de España",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/jaen/juanma-moreno-urge-vox-asumir-corresponsabilidad-entrar-20261207134247-nts.html",
+  "fecha": "2026-12-07T12:56:02.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Nueva Canarias propone 266 enmiendas a los Presupuestos autonómicos por un importe de 211 millones",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/nueva-canarias-propone-266-enmiendas-presupuestos-autonomicos-importe-211-millones_1_13721245.html",
+  "fecha": "2026-12-07T13:00:03.000Z",
+  "partidos": [
+   "upc"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Núñez acusa a Page de «carecer de autoridad política» para marcar exigencias a Feijóo sobre financiación",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/nunez-acusa-page-carecer-autoridad-politica-marcar-20261207135844-nt.html",
+  "fecha": "2026-12-07T13:00:12.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
+  "fecha": "2026-12-07T13:06:15.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Primer choque entre el Gobierno en funciones y el PP por el traspaso de poderes",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/primer-choque-gobierno-funciones-pp-traspaso-poderes-20261207122932-ntrc.html",
+  "fecha": "2026-12-07T13:09:05.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "Éxodo en Ceuta: «Como no ganó Sánchez nos van a expulsar»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/exodo-ceuta-gano-sanchez-van-expulsar-20261207005732-nt.html",
+  "fecha": "2026-12-07T13:13:26.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
+ },
+ {
+  "titulo": "PP y Vox escenifican su primer acuerdo postelectoral con una ofensiva sobre el censo y Melilla",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-vox-sellan-primer-acuerdo-postelectoral-investigar-20261207102738-ntrc.html",
+  "fecha": "2026-12-07T13:20:59.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-07T13:38:04.671Z"
  }
 ]

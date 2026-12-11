@@ -6722,6 +6722,26 @@
   "vista": "2026-12-11T05:55:37.508Z"
  },
  {
+  "titulo": "La Catalunya a la que vuelve Puigdemont: más población, menos delincuencia y con la vivienda y Rodalies al límite",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/catalunya-vuelve-puigdemont-poblacion-delincuencia-vivienda-rodalies-limite_1_13717901.html",
+  "fecha": "2026-12-10T21:40:26.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
+  "fecha": "2026-12-10T21:44:35.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
   "titulo": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
   "medio": "El Mundo",
   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
@@ -6847,6 +6867,26 @@
   "vista": "2026-12-11T05:55:37.508Z"
  },
  {
+  "titulo": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
+  "fecha": "2026-12-11T04:00:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
+  "fecha": "2026-12-11T04:00:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
   "titulo": "El juez Pedraz sale en defensa de la UCO tras las críticas del Gobierno al informe que implica a Pedro Sánchez en las cloacas",
   "medio": "20minutos",
   "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html",
@@ -6960,5 +7000,529 @@
    "psoe"
   ],
   "vista": "2026-12-11T05:55:37.508Z"
+ },
+ {
+  "titulo": "Sílvia Orriols, la nova gran adversària de Puigdemont",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/silvia-orriols-nova-gran-adversaria-puigdemont_1_5938918.html",
+  "fecha": "2026-12-11T06:01:30.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Vox fija un plazo de mes y medio para que el nuevo gobierno \"eche a andar\" y avanza que aportarán perfiles técnicos",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-vox-fija-plazo-mes-medio-nuevo-gobierno-eche-andar-avanza-aportaran-perfiles-tecnicos-20261211095410.html",
+  "fecha": "2026-12-11T08:54:10.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Aitor Esteban (PNV) rechaza las sospechas sobre el 29N pero avisa: \"En el CERA siempre gana el partido que está en el Gobierno\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/pais-vasco/2026/12/11/6b1bb1f3e9cf4ab8018b456d.html",
+  "fecha": "2026-12-11T08:54:54.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Un dia per a la història: demà torna Carles Puigdemont",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/analisi/dia-historia-dema-torna-carles-puigdemont_7_5939386.html",
+  "fecha": "2026-12-11T09:11:32.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Julio Mateo sustituye a Teodoro Sosa como candidato del Primero Canarias a alcalde de Gáldar",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/elecciones/autonomicas-municipales/julio-mateo-sustituye-teodoro-sosa-candidato-primero-20261211111055-nt.html",
+  "fecha": "2026-12-11T10:10:56.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Aitor Esteban refuerza la opción de un grupo parlamentario compartido entre el PNV y Coalición Canaria",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/local/paisvasco/20261211/11705893/aitor-esteban-refuerza-opcion-grupo-parlamentario-compartido-pnv-coalicion-canaria.html",
+  "fecha": "2026-12-11T10:14:54.000Z",
+  "partidos": [
+   "cc",
+   "pnv"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Julio Mateo sustituye a Teodoro Sosa como candidato de Primero Canarias a la Alcaldía de Gáldar",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/julio-mateo-sustituye-teodoro-sosa-candidato-canarias-alcaldia-galdar_1_13729502.html",
+  "fecha": "2026-12-11T10:24:03.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Vox enfría un pacto inminente por “el caos y el desastre” de Sánchez: “No se puede llegar a un acuerdo en cinco días”",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261211/11705957/vox-enfria-pacto-inminente-caos-desastre-sanchez-llegar-acuerdo-cinco-dias.html",
+  "fecha": "2026-12-11T10:55:52.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "UPN presentará una enmienda a la totalidad de los presupuestos del tripartito y PSN de Pamplona",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/upn-anuncia-enmienda-totalidad-presupuestos-pamplona-ambicion-845495-16.html",
+  "fecha": "2026-12-11T11:25:19.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Arturo Pérez-Reverte explica el principal problema que tiene Vox para formar Gobierno",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/culturas/tv/arturo-perezreverte-estafado-jovenes-rebelan-woke-20261211110307-nt.html",
+  "fecha": "2026-12-11T11:27:07.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Diputación Permanente se reunirá para votar los últimos decretos de Sánchez un día antes de la formación de las nuevas Cortes",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html",
+  "fecha": "2026-12-11T11:43:15.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Page pide a PP y Vox que no alcancen \"pactos en A y en B\" y advierte que los ciudadanos \"no solo quieren predicadores\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/castilla-lamancha/noticia-page-pide-pp-vox-no-alcancen-pactos-advierte-ciudadanos-no-solo-quieren-predicadores-20261211124435.html",
+  "fecha": "2026-12-11T11:44:35.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Ayuso acusa al PSOE de promover la polémica del ático: «Que se dirima en un juzgado»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/ayuso-acusa-psoe-promover-polemica-atico-dirima-20261211121245-ntrc.html",
+  "fecha": "2026-12-11T11:50:37.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Feijóo exige a Sánchez que se oponga el lunes en Bruselas a que las sanciones de la UE a Delcy Rodríguez decaigan",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/feijoo-exige-sanchez-que-se-oponga-lunes-bruselas-levantamiento-sanciones-delcy-rodriguez_7072266_0.html",
+  "fecha": "2026-12-11T12:06:39.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Vox cree que «algún acuerdo habrá» con el PP antes del 23 de diciembre",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/vox-cree-acuerdo-pp-diciembre-20261211122034-ntrc.html",
+  "fecha": "2026-12-11T12:15:43.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
+  "fecha": "2026-12-11T12:44:20.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral desestima los recursos de PP y Vox contra la victoria del PSOE en Melilla y ratifica el resultado",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-jec-rechaza-recursos-pp-vox-contra-victoria-psoe-melilla-29n-20261211135038.html",
+  "fecha": "2026-12-11T12:50:38.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla y en otros 12 del voto exterior",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/junta-electoral-rechaza-los-recursos-pp-vox-contra-victoria-psoe-melilla_7072301_0.html",
+  "fecha": "2026-12-11T12:55:20.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral Central rebutja la pretensió del PP i Vox de repetir les eleccions a Melilla",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/junta-electoral-central-rebutja-pretensio-pp-vox-repetir-eleccions-melilla_1_5939617.html",
+  "fecha": "2026-12-11T13:11:01.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
+  "fecha": "2026-12-11T13:17:19.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Pedraz matiza su ultimátum al PSOE: el partido podrá negarse a entregar documentos que puedan incriminarle",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pedraz-matiza-ultimatum-psoe-partido-podra-negarse-20261211141901-ntrc.html",
+  "fecha": "2026-12-11T13:50:19.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral rechaza el recurso de Frente Amplio en Asturias y confirma la adjudicación del último escaño al PSOE",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/junta-electoral-rechaza-recurso-frente-amplio-asturias-confirma-adjudicacion-ultimo-escano-psoe_7072373_0.html",
+  "fecha": "2026-12-11T14:56:17.000Z",
+  "partidos": [
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+  "fecha": "2026-12-11T14:57:36.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Frente Amplio intenta amarrar a los socios de la coalición para evitar nuevas fugas tras el rechazo de Compromís",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/frente-amplio-intenta-amarrar-socios-coalicion-evitar-20261211130526-ntrc.html",
+  "fecha": "2026-12-11T16:06:52.000Z",
+  "partidos": [
+   "compromis",
+   "frente-amplio"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
+  "fecha": "2026-12-11T16:42:49.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El PP critica a Sánchez por pedir aplazar el Consejo Europeo sin hablar con Feijóo: \"Desleal hasta el último minuto\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-critica-sanchez-por-pedir-aplazar-consejo-europeo-sin-hablar-con-feijoo-desleal-hasta-ultimo-minuto_7072419_0.html",
+  "fecha": "2026-12-11T16:46:14.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Fiscalía se niega a retirar el pasaporte a Begoña Gómez: la derrota de Sánchez no aumenta el riesgo de fuga",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/fiscalia-niega-retirar-pasaporte-begona-gomez-derrota-20261211164559-ntrc.html",
+  "fecha": "2026-12-11T16:46:51.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Nueva Canarias pide a Clavijo que aclare si mantiene su confianza en el administrador de RTVC",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/nueva-canarias-pide-clavijo-aclare-si-mantiene-confianza-administrador-rtvc_1_13731026.html",
+  "fecha": "2026-12-11T16:58:30.000Z",
+  "partidos": [
+   "upc"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El Gobierno pide a la UE aplazar el levantamiento de sanciones a Delcy Rodríguez como exigía el PP para cumplir la ley",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-gobierno-pide-ue-aplazar-levantamiento-sanciones-delcy-rodriguez-exigia-pp-cumplir-ley-20261211180144.html",
+  "fecha": "2026-12-11T17:01:44.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La oposición arremete contra el PP gallego por pedir a las familias que denuncien a los profesores que no acaten la “neutralidad ideológica”",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/oposicion-arremete-pp-gallego-pedir-familias-denuncien-profesores-no-acaten-neutralidad-ideologica_1_13730885.html",
+  "fecha": "2026-12-11T17:09:26.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+  "fecha": "2026-12-11T17:16:16.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El Gobierno en funciones pide a la UE aplazar la votación sobre las sanciones a Venezuela hasta que Feijóo sea investido",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html",
+  "fecha": "2026-12-11T17:22:24.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Coalición Canaria afirma que en El Hierro hay unas mil personas que llegaron en cayuco a la isla",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/politica/coalicion-canaria-afirma-hierro-mil-personas-llegaron-20261211161720-nt.html",
+  "fecha": "2026-12-11T18:22:39.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Sánchez intenta que también sea Feijóo quien discuta con la UE sobre las sanciones a Delcy",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-exige-gobierno-rechace-bruselas-levantamiento-sanciones-20261211132123-ntrc.html",
+  "fecha": "2026-12-11T18:34:59.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones en Melilla",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/junta-electoral-central-rechaza-recursos-pp-vox-20261211134034-ntrc.html",
+  "fecha": "2026-12-11T19:04:11.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "L'expresident Carles Puigdemont, tanca la porta de la Casa de la República, a Waterloo, Bèlgica, hores abans de tornar a Catalunya.",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/l-expresident-carles-puigdemont-tanca-porta-casa-republica-waterloo-belgica-hores-tornar-catalunya_8_5940198.html",
+  "fecha": "2026-12-11T19:09:44.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
+  "fecha": "2026-12-11T19:24:23.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Puigdemont surt de Waterloo: tots els detalls del retorn de l’exili",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/puigdemont-surt-waterloo-tots-detalls-retorn-puigdemont_1_5938914.html",
+  "fecha": "2026-12-11T19:29:07.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
+  "fecha": "2026-12-11T20:21:42.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
+  "fecha": "2026-12-11T20:23:48.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
+  "fecha": "2026-12-11T20:28:58.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El PP denunciará ante la Justicia el resultado de las elecciones del 29N en Melilla por presunto fraude electoral",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-denunciara-ante-justicia-resultado-elecciones-29n-melilla-presunto-fraude-electoral_7072528_0.html",
+  "fecha": "2026-12-11T21:13:08.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El trauma de las renovaciones fallidas con Almunia y Rubalcaba revive en el PSOE tras Sánchez",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1c484afc6c839c2b8b4595.html",
+  "fecha": "2026-12-11T21:52:57.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE: \"Sánchez quería salvarla, pero lo hemos pillado\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
+  "fecha": "2026-12-11T21:53:08.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html",
+  "fecha": "2026-12-11T21:53:55.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
+  "fecha": "2026-12-11T22:27:19.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Puigdemont regresa en pie de guerra contra el gobierno de Illa en la Generalitat",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/puigdemont-regresa-pie-guerra-gobierno-illa-generalitat-20261212000246-ntrc.html",
+  "fecha": "2026-12-11T23:03:46.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "La cúpula de Izquierda Unida se reúne este sábado entre presiones por el 29-N y la cumbre de Otegi en Gernika",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/cupula-izquierda-unida-reune-sabado-presiones-29n-20261212000315-ntrc.html",
+  "fecha": "2026-12-11T23:04:55.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Las primeras horas de Puigdemont en Catalunya: En coche oficial al Parlament y visita a Amer",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html",
+  "fecha": "2026-12-11T23:05:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html",
+  "fecha": "2026-12-11T23:05:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
+ },
+ {
+  "titulo": "El PNV comienza a enfriar el temor al futuro Gobierno y rehúsa equiparar al PP con Vox",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pnv-comienza-enfriar-temor-futuro-gobierno-rehusa-20261211001041-nt.html",
+  "fecha": "2026-12-11T23:12:38.000Z",
+  "partidos": [
+   "pnv",
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-11T23:38:49.878Z"
  }
 ]

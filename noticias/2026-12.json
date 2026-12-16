@@ -9565,6 +9565,16 @@
   "vista": "2026-12-15T12:02:24.104Z"
  },
  {
+  "titulo": "El PP europeo pide a Feijóo que forme un gobierno proeuropeo, pro Ucrania y pro Estado de derecho tras la advertencia de Vox",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/internacional/pp-europeo-pide-feijoo-que-forme-un-gobierno-proeuropeo-pro-ucrania-pro-estado-derecho_7073585_0.html",
+  "fecha": "2026-12-15T09:47:23.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
   "titulo": "Detingut un regidor del PP pel cas contra el narcotraficant Sito Miñanco",
   "medio": "Ara",
   "url": "https://www.ara.cat/politica/detingut-regidor-pp-pel-cas-narcotraficant-sito-minanco_1_5943746.html",
@@ -9685,5 +9695,459 @@
    "pp"
   ],
   "vista": "2026-12-15T12:02:24.104Z"
+ },
+ {
+  "titulo": "Sergio Murugarren, candidato a la alcaldía de Azagra por UPN",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/15/sergio-murugarren-candidato-alcaldia-azagra-upn-845939-19.html",
+  "fecha": "2026-12-15T12:21:47.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
+  "fecha": "2026-12-15T12:31:07.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El Gobierno tacha de “abominable” la remigración de PP y Vox y secunda la definición de “limpieza étnica” de Merz",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
+  "fecha": "2026-12-15T12:35:08.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "PP y Vox rechazan tramitar por la vía de urgencia la revisión de los aforamientos solicitada por las víctimas de la dana",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/pp-vox-rechazan-tramitar-via-urgencia-revision-aforamientos-solicitada-victimas-dana_1_13737444.html",
+  "fecha": "2026-12-15T13:04:32.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP quita hierro al aviso de Vox contra los pactos en Europa y sostiene que la negociación avanza",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-quita-hierro-aviso-vox-contra-los-pactos-europa-sostiene-que-negociacion-avanza_7073704_0.html",
+  "fecha": "2026-12-15T13:24:03.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Compromís, siempre que sí a Sánchez: también apoya el indulto del exfiscal general del Estado",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/compromis-siempre-sanchez-apoya-indulto-exfiscal-general-20261215120733-nt.html",
+  "fecha": "2026-12-15T13:34:12.000Z",
+  "partidos": [
+   "compromis",
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Sánchez deja pendiente de su último Consejo de Ministros el indulto a García Ortiz",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/sanchez-deja-pendiente-ultimo-consejo-ministros-indulto-20261215144916-ntrc.html",
+  "fecha": "2026-12-15T13:49:17.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PSOE denuncia que la dimisión del director de Ordenación Turística confirma el “fracaso” de la política turística del Gobierno de Canarias",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/sociedad/psoe-denuncia-dimision-director-ordenacion-turistica-confirma-fracaso-politica-turistica-gobierno-canarias_1_13737993.html",
+  "fecha": "2026-12-15T13:51:47.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El Gobierno canario (CC-PP), \"intranquilo\" ante el modelo migratorio del futuro Ejecutivo central y el uso de la 'remigración'",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/gobierno-canario-cc-pp-intranquilo-modelo-migratorio-futuro-ejecutivo-central-remigracion_1_13738237.html",
+  "fecha": "2026-12-15T13:59:38.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Felipe González desafía al PSOE ante la amenaza de expediente: \"Mi partido nunca me suspenderá de militancia\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/15/6b214957e4d4d85d3e8b4599.html",
+  "fecha": "2026-12-15T14:09:58.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/vox-recurre-supremo-resultados-elecciones-melilla_1_13738448.html",
+  "fecha": "2026-12-15T14:52:12.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP afirma tras la condena a Fernández Díaz que “no somos el partido del 'lawfare'” y el PSOE pide explicaciones",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261215/11709231/psoe-exige-feijoo-pp-explicaciones-necesarias-condena-fernandez-diaz.html",
+  "fecha": "2026-12-15T15:01:40.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Vox pide al Tribunal Supremo que repita las elecciones en Melilla por “graves irregularidades”",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261215/11709221/vox-pide-tribunal-supremo-repita-elecciones-melilla-graves-irregularidades.html",
+  "fecha": "2026-12-15T15:26:51.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Felipe González afirma que el PSOE \"nunca\" le suspenderá de militancia: quiere \"volver a ser parte de un partido socialdemócrata\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/felipe-gonzalez-afirma-que-psoe-nunca-le-suspendera-militancia-quiere-volver-ser-parte-un-partido-socialdemocrata_7073824_0.html",
+  "fecha": "2026-12-15T15:28:32.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Vox lleva al Supremo los resultados de Melilla e insiste en la repetición electoral en la ciudad autónoma",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/vox-lleva-supremo-resultados-melilla-tras-rechazo-20261215155146-ntrc.html",
+  "fecha": "2026-12-15T15:38:08.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PSOE reclama a Feijóo que \"pida perdón\" por la 'Operación Kitchen' porque pretendía beneficiar al PP",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-psoe-reclama-feijoo-pida-perdon-operacion-kitchen-porque-pretendia-beneficiar-pp-20261215164355.html",
+  "fecha": "2026-12-15T15:43:55.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
+  "fecha": "2026-12-15T17:37:53.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PSOE intenta cargar la sentencia sobre los hombros de Feijóo: «Debe pedir perdón»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/psoe-socios-exigen-explicaciones-pp-tras-sentencia-20261215160941-ntrc.html",
+  "fecha": "2026-12-15T17:38:27.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El plantón del PSE en el homenaje a Leizaola abre otra brecha con el PNV por el «relato histórico»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pse-planta-pnv-acto-recuerdo-leizaola-desacuerdo-20261215133830-nt.html",
+  "fecha": "2026-12-15T17:49:10.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Los partidos de Frente Amplio exigen a Feijóo que dé explicaciones tras la condena al exministro Fernández Díaz",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-partidos-frente-amplio-exigen-feijoo-explicaciones-condena-exministro-fernandez-diaz-20261215190010.html",
+  "fecha": "2026-12-15T18:00:10.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Un dirigente de UPN realiza obras para su bufete en Pamplona con un trámite tardío y sin permiso de la comunidad de vecinos",
+  "medio": "elDiario.es Navarra",
+  "url": "https://www.eldiario.es/navarra/dirigente-upn-realiza-obras-bufete-pamplona-licencia-permiso-comunidad-vecinos_1_13734144.html",
+  "fecha": "2026-12-15T18:00:40.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Feijóo defiende la independencia de los jueces y pide al PSOE \"callarse\"",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-15/pp-psoe-sentencia-caso-kitchen-lawfare_4484989/",
+  "fecha": "2026-12-15T19:53:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP «respeta» la condena por 'Kitchen' y aprovecha para señalar al PSOE: «No somos el partido del 'lawfare'»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/estatutos-pp-abocan-fernandez-diaz-expulsion-condena-20261215160644-ntrc.html",
+  "fecha": "2026-12-15T19:55:58.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "UPN convierte una causa contra Vox por llamar “etarra” al alcalde de Pamplona en una campaña contra Asiron",
+  "medio": "elDiario.es Navarra",
+  "url": "https://www.eldiario.es/navarra/upn-convierte-causa-vox-llamar-etarra-alcalde-pamplona-campana-asiron_1_13738159.html",
+  "fecha": "2026-12-15T21:01:52.000Z",
+  "partidos": [
+   "upn",
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Feijóo dice que el PP respeta la condena a Fernández Díaz y carga contra el PSOE: \"Lo que podría hacer es callarse\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/15/6b214672e85ece78578b4595.html",
+  "fecha": "2026-12-15T21:18:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP gallego y el narco: la línea que une a los populares con el contrabando y el tráfico de drogas",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/pp-gallego-narco-linea-une-populares-contrabando-trafico-drogas_1_13738542.html",
+  "fecha": "2026-12-15T21:43:18.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El Frente Amplio echa a andar en el Congreso con un cónclave para definir el rol de Ada Colau y Emilio Delgado",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/frente-amplio-echa-andar-congreso-conclave-definir-rol-ada-colau-emilio-delgado_1_13738849.html",
+  "fecha": "2026-12-15T21:43:18.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
+  "fecha": "2026-12-15T21:49:00.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Feijóo invoca el espíritu de la Ley para la Reforma Política para unir a los españoles: \"Voy a estar a la altura\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-feijoo-invoca-espiritu-ley-reforma-politica-unir-espanoles-voy-estar-altura-20261215232138.html",
+  "fecha": "2026-12-15T22:21:38.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "¿Quiénes son las nuevas escuderas de Feijóo que monitorizan su aterrizaje en Moncloa?",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/nuevas-escuderas-feijoo-monitorizan-aterrizaje-moncloa-20261216003349-nt.html",
+  "fecha": "2026-12-15T23:34:38.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Gonzalo Bernardos, economista: «Vox busca deshacerse de 947.739 funcionarios»",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/economia/gonzalo-bernardos-economista-vox-busca-deshacerse-947739-20261207005622-nt.html",
+  "fecha": "2026-12-15T23:56:22.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Feijóo reconoce el peso del PP de Ayuso en la victoria del 29N: «Sin ti no habría sido posible»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/madrid/feijoo-reconoce-peso-pp-ayuso-victoria-29n-20261215215753-nt.html",
+  "fecha": "2026-12-16T00:08:49.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Los socios de Colau le exigen «no repetir la experiencia de Sumar» para quedarse en la coalición",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/socios-colau-exigen-repetir-experiencia-sumar-quedarse-20261216011714-nt.html",
+  "fecha": "2026-12-16T00:18:02.000Z",
+  "partidos": [
+   "frente-amplio"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El PP cree que la amnistía anunciada por Delcy es un espaldarazo a Feijóo ante Europa",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-cree-amnistia-anunciada-delcy-espaldarazo-feijoo-20261216011752-nt.html",
+  "fecha": "2026-12-16T00:19:56.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Bolaños, Rubio, Ezcurra y Varela: así son los cuatro negociadores que se encargarán del traspaso de poderes entre Sánchez y Feijóo",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/bolanos-rubio-ezcurra-varela-asi-son-los-cuatro-negociadores-que-se-encargaran-traspaso-poderes-entre-sanchez-feijoo_7073607_0.html",
+  "fecha": "2026-12-16T04:00:00.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Moncloa plantea prorrogar el decreto anticrisis que caduca este mes entre avisos del PP contra excesos en el gasto público",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/moncloa-plantea-prorrogar-decreto-anticrisis-que-caduca-este-mes-entre-avisos-pp-contra-excesos-gasto-publico_7073857_0.html",
+  "fecha": "2026-12-16T04:00:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Las dudas del PP con el tratado de Gibraltar encienden las alarmas a los dos lados de la antigua verja",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-16/las-dudas-del-pp-con-el-tratado-de-gibraltar-encienden-las-alarmas-a-lo-dos-lados-de-la-antigua-verja_4485070/",
+  "fecha": "2026-12-16T04:00:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El bloqueo de los órganos estatutarios irrita al PP tras un informe crítico de la Sindicatura",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/local/valencia/20261216/11709247/bloqueo-organos-estatutarios-irrita-pp-informe-desfavorable-sindicatura.html",
+  "fecha": "2026-12-16T04:30:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El “crédito sin fisuras” a Manuel Morocho, el inspector jefe al que el PP trató de destruir",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-16/el-credito-sin-fisuras-a-manuel-morocho-el-inspector-jefe-al-que-el-pp-trato-de-destruir.html",
+  "fecha": "2026-12-16T04:30:01.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html",
+  "fecha": "2026-12-16T04:30:01.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Armengol retrasa la elección de sus portavoces del PSOE mientras busca el consenso sobre la fecha del congreso",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/elecciones-generales/2026-12-16/armengol-retrasa-la-eleccion-de-sus-portavoces-del-psoe-mientras-busca-el-consenso-sobre-la-fecha-del-congreso.html",
+  "fecha": "2026-12-16T04:30:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "El ideólogo de las deportaciones masivas aplaude a Feijóo por alinearse con la “remigración”, concepto que no asumen ni Meloni ni Le Pen",
+  "medio": "El País",
+  "url": "https://elpais.com/internacional/2026-12-16/el-ideologo-de-las-deportaciones-masivas-aplaude-a-feijoo-por-alinearse-con-la-remigracion-concepto-que-no-asumen-ni-meloni-ni-le-pen.html",
+  "fecha": "2026-12-16T04:30:01.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "La condena a Fernández Díaz certifica el plan para proteger al PP de sus causas por corrupción",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261216/11709438/audiencia-da-probado-cupula-interior-rajoy-orquesto-operacion-kitchen.html",
+  "fecha": "2026-12-16T05:00:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Sánchez adopta un perfil discreto en su adiós como jefe del Ejecutivo",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261216/11709439/sanchez-adopta-perfil-discreto-adios-jefe-ejecutivo.html",
+  "fecha": "2026-12-16T05:00:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
+ },
+ {
+  "titulo": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
+  "fecha": "2026-12-16T05:28:15.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-16T05:58:58.122Z"
  }
 ]

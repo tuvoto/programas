@@ -11733,6 +11733,16 @@
   "vista": "2026-12-17T19:46:28.254Z"
  },
  {
+  "titulo": "El comentario homófobo del alcalde de Alicante, del PP, a un concejal de Compromís: \"A usted lo del churro le encanta\"",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/comentario-homofobo-alcalde-alicante-concejal-pleno-churro-le-encanta_1_13744785.html",
+  "fecha": "2026-12-17T17:23:37.000Z",
+  "partidos": [
+   "compromis"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
   "titulo": "La Fiscalía se opone a amnistiar a tres mossos acusados de ayudar a huir a Puigdemont en 2024",
   "medio": "La Vanguardia",
   "url": "https://www.lavanguardia.com/politica/20261217/11711308/fiscalia-opone-amnistiar-tres-mossos-acusados-ayudar-huir-puigdemont-2024.html",
@@ -12365,6 +12375,16 @@
   "vista": "2026-12-18T09:43:37.550Z"
  },
  {
+  "titulo": "Illa recela de la oferta de diálogo ampliada del PP catalán sobre ocupación, educación y vivienda",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11711827/illa-recela-oferta-dialogo-ampliada-pp-catalan-sobre-ocupacion-educacion-vivienda.html",
+  "fecha": "2026-12-18T09:33:25.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
   "titulo": "Llorca sitúa a una 'pata negra' del PP al frente de Vivienda por la marcha de Camarero al Senado",
   "medio": "El Confidencial",
   "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-18/llorca-historica-pp-vivienda-marcha-camararo-senado_4487393/",
@@ -12383,5 +12403,451 @@
    "junts"
   ],
   "vista": "2026-12-18T09:43:37.550Z"
+ },
+ {
+  "titulo": "Zizur Mayor aprueba un presupuesto de casi 20 millones con la abstención de UPN y EH Bildu",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/zizur-mayor-aprueba-presupuesto-20-millones-abstencion-upn-eh-bildu-846318-16.html",
+  "fecha": "2026-12-18T09:42:46.000Z",
+  "partidos": [
+   "bildu",
+   "upn"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Pradales reta al PP vasco a defender ante Feijóo el Cupo, los traspasos y las inversiones",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pradales-reta-pp-vasco-defender-ante-feijoo-20261218110639-nt.html",
+  "fecha": "2026-12-18T10:07:32.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+  "fecha": "2026-12-18T10:14:53.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Pérez Llorca sitúa en Vivienda a una histórica del PP de Valencia para sustituir a Camarero, que se incorpora al Senado",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/perez-llorca-situa-vivienda-historica-pp-valencia-sustituir-camarero-vivienda_1_13746006.html",
+  "fecha": "2026-12-18T10:36:54.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Pérez Llorca vuelve a conceder 300.000 euros del presupuesto de Emergencias a la Fundación Toro de Lidia como impulsó Vox",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-vuelve-conceder-300-000-euros-presupuesto-emergencias-fundacion-toro-lidia-impulso-vox_1_13746121.html",
+  "fecha": "2026-12-18T11:02:02.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+  "fecha": "2026-12-18T11:07:39.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Bildu ofrece sus votos para que la izquierda tenga la mayor representación posible en la Mesa del Congreso",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-bildu-ofrece-votos-izquierda-tenga-mayor-representacion-posible-mesa-congreso-20261218121100.html",
+  "fecha": "2026-12-18T11:11:00.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
+  "fecha": "2026-12-18T11:20:29.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Júlia Boada (Comuns) i Daniel Serrano (PP), nous senadors de designació autonòmica per Catalunya",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/julia-boada-comuns-daniel-serrano-pp-nous-senadors-designacio-autonomica-catalunya_25_5947507.html",
+  "fecha": "2026-12-18T11:21:21.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía Nacional detiene a tres personas por financiación ilegal del partido de Alvise Pérez",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html",
+  "fecha": "2026-12-18T11:32:27.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El exportavoz socialista Luis Álvarez, nuevo vicevaledor con el apoyo de PP tras romper un consenso de décadas",
+  "medio": "elDiario.es Galicia",
+  "url": "https://www.eldiario.es/galicia/exportavoz-socialista-luis-alvarez-nuevo-vicevaledor-apoyo-pp-romper-consenso-decadas_1_13746100.html",
+  "fecha": "2026-12-18T11:43:04.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de 'Alvise'",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-policia-detiene-tres-personas-operacion-presunta-financiacion-ilegal-alvise-20261218124515.html",
+  "fecha": "2026-12-18T11:45:15.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Tres detinguts en una operació pel presumpte finançament il·legal del partit d’Alvise Pérez",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/tres-detinguts-operacio-partit-d-alvise-perez-presumpte-financament-il-legal_1_5947527.html",
+  "fecha": "2026-12-18T11:47:47.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de Alvise Pérez",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html",
+  "fecha": "2026-12-18T11:52:51.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PNV promete una defensa «férrea» del autogobierno y el derecho a decidir frente al PP-Vox",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pnv-promete-defensa-ferrea-autogobierno-derecho-decidir-20261218131355-nt.html",
+  "fecha": "2026-12-18T12:32:16.000Z",
+  "partidos": [
+   "pnv",
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Junta Electoral revoca la retirada de las menciones a Vox de una exposición sobre “narrativas extremistas”",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-18/la-junta-electoral-revoca-la-retirada-de-las-menciones-a-vox-de-una-exposicion-sobre-narrativas-extremistas.html",
+  "fecha": "2026-12-18T12:33:51.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/",
+  "fecha": "2026-12-18T12:49:00.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE pide a la Audiencia Nacional imputar a Dolores de Cospedal: \"Ordenó a Villarejo destruir pruebas\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/psoe-pide-audiencia-nacional-imputar-dolores-cospedal-ordeno-villarejo-destruir-pruebas_1_13746406.html",
+  "fecha": "2026-12-18T12:56:39.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía detiene a tres empresarios en una operación contra la presunta financiación ilegal de la campaña de Alvise Pérez",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/policia-detiene-tres-empresarios-presunta-financiacion-ilegal-20261218123009-ntrc.html",
+  "fecha": "2026-12-18T13:03:54.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El consejero de Política Territorial de Canarias duda de que Vox defienda las ayudas agrícolas a Canarias si llega al Gobierno",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/consejero-politica-territorial-canarias-duda-vox-defienda-ayudas-agricolas-canarias-si-llega-gobierno_1_13746758.html",
+  "fecha": "2026-12-18T13:05:23.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, deja la política",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/",
+  "fecha": "2026-12-18T13:19:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE busca apoyos a su izquierda para blindar cuatro plazas en la Mesa del Congreso y no descarta ceder un asiento",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-psoe-busca-apoyos-izquierda-blindar-cuatro-plazas-mesa-congreso-no-descarta-ceder-asiento-20261218142029.html",
+  "fecha": "2026-12-18T13:20:29.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Sánchez Llibre reclama al nou govern un model de finançament perquè Rodalies funcioni “d’una punyetera vegada”",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/economia/patronals/sanchez-lllibre-reclama-nou-govern-model-financament-perque-rodalies-funcioni-d-punyetera-vegada_1_5947621.html",
+  "fecha": "2026-12-18T13:21:31.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Vox bajo la sombra de la corrupción, ¿qué investiga la Fiscalía Europea?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11712130/vox-sombra-corrupcion-que-investiga-fiscalia-europea.html",
+  "fecha": "2026-12-18T13:35:49.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html",
+  "fecha": "2026-12-18T13:36:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, renuncia a su acta para la nueva legislatura y deja la política",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/18/6b25346ce9cf4afc518b4573.html",
+  "fecha": "2026-12-18T13:42:33.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Vox defiende que los asesores locales pueden trabajar para eurodiputados y ve \"desproporcionado\" el \"requerimiento\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
+  "fecha": "2026-12-18T13:47:32.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/diputado-psoe-juanfran-serrano-que-fue-mano-derecha-santos-cerdan-anuncia-que-deja-politica_7075395_0.html",
+  "fecha": "2026-12-18T14:06:34.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Vox defiende al diputado al que Buxadé contrató con dinero del Parlamento Europeo para hacer informes",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/vox-defiende-diputado-buxade-contrato-dinero-parlamento-europeo-informes_1_13747116.html",
+  "fecha": "2026-12-18T14:56:53.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE entrega al juez Pedraz las hojas de encargo con alrededor de 200 despachos de abogados",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/psoe-entrega-juez-pedraz-hojas-encargo-alrededor-200-despachos-abogados_1_13747027.html",
+  "fecha": "2026-12-18T14:57:18.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Mesa del Congreso agita la izquierda: ERC contempla entrar y Frente Amplio lanza su propuesta",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11712219/mesa-congreso-abre-debate-izquierda-erc-contempla-entrar-frente-amplio-lanza-propuesta.html",
+  "fecha": "2026-12-18T15:01:37.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE contrató a cerca de 200 abogados en cinco años",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261218/11712207/psoe-contrato-cerca-200-abogados-cinco-anos.html",
+  "fecha": "2026-12-18T15:10:33.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal en Kitchen",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html",
+  "fecha": "2026-12-18T15:13:54.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Vídeo de Félix Bariáin (UAGN) replicando a Araiz (Bildu)",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/multimedia/videos/navarra/2026/12/18/video-felix-bariain-uagn-replicando-araiz-bildu.html",
+  "fecha": "2026-12-18T15:49:30.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Félix Bariáin (UAGN) replica a Araiz (Bildu): \"Si le ha molestado la palabra dictadura la cambio, pero no cambio que estamos en la peor situación fiscal de España\"",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/18/felix-bariain-uagn-replica-araiz-bildu-le-molestado-palabra-dictadura-cambio-no-cambio-peor-situacion-fiscal-espana-846406-15.html",
+  "fecha": "2026-12-18T15:50:55.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Alvise ganó 426.309 euros como consultor de comunicación desde 2024, el segundo eurodiputado con más ingresos externos",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/alvise-gano-426-309-euros-como-consultor-comunicacion-desde-2024-segundo-eurodiputado-con-mas-ingresos-externos_7075452_0.html",
+  "fecha": "2026-12-18T15:57:33.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE entrega finalmente al juez del caso Cloacas el listado de sus abogados y sus contratos",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/psoe-entrega-finalmente-juez-cloacas-listado-abogados-20261218165128-ntrc.html",
+  "fecha": "2026-12-18T16:22:24.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Vox defiende la legalidad del trabajo del diputado José María Sánchez para su delegación en Bruselas",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
+  "fecha": "2026-12-18T16:25:07.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
+  "fecha": "2026-12-18T16:44:49.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE entrega al juez del caso Leire documentación sobre los abogados contratados entre 2021 y 2025",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-entrega-juez-caso-leire-documentacion-sobre-los-abogados-contratados-entre-2021-2025_7075482_0.html",
+  "fecha": "2026-12-18T16:47:29.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Un concejal de Vox impide a vecinos del sur de Tenerife reunirse en un espacio municipal",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/sociedad/concejal-vox-impide-vecinos-sur-tenerife-reunirse-espacio-municipal_1_13743873.html",
+  "fecha": "2026-12-18T16:49:53.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "Juanfran Serrano, ex mano derecha de Cerdán, deja la política tras aparecer en el informe de la UCO sobre las cloacas del PSOE",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/juanfran-serrano-mano-derecha-cerdan-deja-politica-20261218174123-nts.html",
+  "fecha": "2026-12-18T17:19:17.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE informa el jutge del cas Leire que del 2021 al 2025 va contractar uns 200 advocats i va gastar-se 3,6 milions d’euros",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/psoe-informa-jutge-cas-leire-2021-2025-contractar-200-advocats-gastar-3-6-milions-d-euros_25_5947938.html",
+  "fecha": "2026-12-18T17:20:35.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
+ },
+ {
+  "titulo": "El PSOE comienza su ofensiva para intentar que el PP y Cospedal no se libren por 'Kitchen'",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/psoe-comienza-ofensiva-intentar-pp-cospedal-libren-20261218143605-ntrc.html",
+  "fecha": "2026-12-18T17:29:39.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-18T17:44:05.760Z"
  }
 ]

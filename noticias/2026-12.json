@@ -13072,6 +13072,16 @@
   "vista": "2026-12-18T22:04:55.221Z"
  },
  {
+  "titulo": "Puigdemont, entre lágrimas en su regreso a Girona: \"Es un día muy especial, difícil de olvidar\"",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/puigdemont-lagrimas-regreso-girona-dia-especial-dificil-olvidar_1_13747890.html",
+  "fecha": "2026-12-18T20:41:55.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
   "titulo": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
   "medio": "elDiario.es",
   "url": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html",
@@ -13092,6 +13102,16 @@
   "vista": "2026-12-18T22:04:55.221Z"
  },
  {
+  "titulo": "El rey y Feijóo pierden una oportunidad para acercarse a Catalunya",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/rey-feijoo-pierden-oportunidad-acercarse-catalunya_129_13745704.html",
+  "fecha": "2026-12-18T20:42:08.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
   "titulo": "La desmemoria democrática de los gobiernos de Feijóo en Galicia",
   "medio": "elDiario.es Galicia",
   "url": "https://www.eldiario.es/galicia/desmemoria-democratica-gobiernos-feijoo-galicia_1_13742179.html",
@@ -13100,6 +13120,16 @@
    "pp"
   ],
   "vista": "2026-12-19T05:20:55.731Z"
+ },
+ {
+  "titulo": "Expulsados por la vivienda vacacional y atrapados en la precariedad: por qué los municipios turísticos canarios votan a Vox",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/expulsados-vivienda-vacacional-atrapados-precariedad-municipios-turisticos-canarios-votan-vox_1_13718260.html",
+  "fecha": "2026-12-18T20:42:17.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
  },
  {
   "titulo": "Puigdemont, emocionat, torna a casa: “Pots deixar Girona, però Girona no et deixa mai”",
@@ -13130,6 +13160,16 @@
    "vox"
   ],
   "vista": "2026-12-18T22:04:55.221Z"
+ },
+ {
+  "titulo": "Sánchez: “Necesitamos ganar para irnos al parón lo más cerca posible de arriba”",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/Deportes/futbol/sanchez-necesitamos-ganar-irnos-paron-cerca-posible_1_13747964.html",
+  "fecha": "2026-12-18T22:34:43.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
  },
  {
   "titulo": "De la 'fachosfera' a la 'rojosfera'. La Policía ya conoce la sede de Vox... y no para bien",
@@ -13232,5 +13272,109 @@
    "junts"
   ],
   "vista": "2026-12-19T05:20:55.731Z"
+ },
+ {
+  "titulo": "Què és la remigració: el preu polític que vol fer pagar Vox al PP",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/remigracio-preu-politic-vol-pagar-vox-pp_1_5947738.html",
+  "fecha": "2026-12-19T07:00:33.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "I si tots els partits fan el mateix que Vox amb els assessors?",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/tots-partits-mateix-aixo-investiga-fiscalia-vox_129_5947113.html",
+  "fecha": "2026-12-19T07:00:33.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "Última hora sobre la actualidad política, en directo: negociaciones de PP y Vox para formar Gobierno y traspaso de poderes entre Pedro Sánchez y Feijóo hoy",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261219112606-di.html",
+  "fecha": "2026-12-19T09:42:56.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y PGE",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
+  "fecha": "2026-12-19T10:16:51.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "La salida de Alma Ezcurra de la Eurocámara agita al PP en Bruselas, que acogerá cambios como el regreso de Iturgaiz",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-salida-alma-ezcurra-eurocamara-agita-pp-bruselas-acogera-cambios-regreso-iturgaiz-20261219114449.html",
+  "fecha": "2026-12-19T10:44:49.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "El PP propone que Mari Luz Rokiski y Miguel Ángel Troitiño sean hijos ilustres de Cuenca",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/pp-propone-mari-luz-rokiski-miguel-angel-20261219123844-nt.html",
+  "fecha": "2026-12-19T11:38:44.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "La UE da una «patada» al afán antitrasvases de Page y Sánchez: «Retener agua y compartirla entre regiones»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/ue-patada-afan-antitrasvases-page-sanchez-retener-20261219115525-nt.html",
+  "fecha": "2026-12-19T11:49:31.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "UPN critica que el PSIS del TAV \"vuelve a la casilla de salida de 2015\" y \"un sobrecoste de 100 millones\"",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/19/upn-critica-psis-tav-vuelve-casilla-salida-2015-sobrecoste-100-millones-846493-16.html",
+  "fecha": "2026-12-19T11:59:50.000Z",
+  "partidos": [
+   "upn"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+  "fecha": "2026-12-19T11:59:55.000Z",
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
+ },
+ {
+  "titulo": "Waterloo després de Puigdemont: “Teníem una bona relació de veïns”",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/waterloo-despres-puigdemont-teniem-bona-relacio-veins_1_5947880.html",
+  "fecha": "2026-12-19T12:00:19.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-19T12:20:11.380Z"
  }
 ]

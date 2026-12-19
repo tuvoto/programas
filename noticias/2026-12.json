@@ -13429,6 +13429,16 @@
   "vista": "2026-12-19T19:08:14.890Z"
  },
  {
+  "titulo": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+  "fecha": "2026-12-19T13:10:17.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
   "titulo": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\"",
   "medio": "elDiario.es Catalunya",
   "url": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
@@ -13487,5 +13497,67 @@
    "junts"
   ],
   "vista": "2026-12-19T19:08:14.890Z"
+ },
+ {
+  "titulo": "La guerra sucia del PP contra el independentismo catalán y Podemos sigue impune tras la sentencia de Kitchen",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/guerra-sucia-pp-independentismo-catalan-sigue-impune-sentencia-kitchen_1_13748277.html",
+  "fecha": "2026-12-19T20:41:40.000Z",
+  "partidos": [
+   "podemos",
+   "pp"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
+  "titulo": "El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
+  "fecha": "2026-12-19T20:41:41.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
+  "titulo": "El PSOE discute la sucesión de Sánchez con más líderes territoriales a favor de abordar ya el congreso extraordinario",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
+  "fecha": "2026-12-19T20:41:41.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
+  "titulo": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
+  "fecha": "2026-12-19T21:37:59.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
+  "titulo": "Vox denuncia un intento de asalto a su sede de Barcelona por parte de dos encapuchados",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/cataluna/vox-denuncia-intento-asalto-sede-barcelona-parte-20261219224753-nt.html",
+  "fecha": "2026-12-19T22:18:50.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
+ },
+ {
+  "titulo": "La fecha del relevo de Sánchez tensiona al PSOE antes de que Armengol reúna a los barones",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/fecha-relevo-sanchez-tensiona-psoe-armengol-reuna-20261220000920-ntrc.html",
+  "fecha": "2026-12-19T23:20:40.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-19T23:54:23.571Z"
  }
 ]

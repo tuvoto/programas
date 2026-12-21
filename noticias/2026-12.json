@@ -14228,6 +14228,7 @@
   "url": "https://www.elcorreo.com/politica/votacion-ultimos-decretos-era-sanchez-mete-presion-20261220005012-nt.html",
   "fecha": "2026-12-20T23:51:02.000Z",
   "partidos": [
+   "junts",
    "pnv",
    "psoe"
   ],
@@ -14389,6 +14390,17 @@
   "vista": "2026-12-21T10:43:48.550Z"
  },
  {
+  "titulo": "Pisarello considera que fue un \"error compartido con ERC\" que Colau fuera alcaldesa en 2019 con los votos de Valls",
+  "medio": "elDiario.es Catalunya",
+  "url": "https://www.eldiario.es/catalunya/pisarello-considera-error-colau-fuera-alcaldesa-votos-valls_1_13750206.html",
+  "fecha": "2026-12-21T09:14:00.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
   "titulo": "Vox apunta a que quedan los puntos de \"más fricción\" para cerrar el acuerdo con el PP pero espera tenerlo listo \"pronto\"",
   "medio": "20minutos",
   "url": "https://www.20minutos.es/nacional/vox-apunta-que-quedan-los-puntos-mas-friccion-para-cerrar-acuerdo-con-pp-pero-espera-tenerlo-listo-pronto_7076023_0.html",
@@ -14472,5 +14484,435 @@
    "psoe"
   ],
   "vista": "2026-12-21T10:43:48.550Z"
+ },
+ {
+  "titulo": "El Gobierno CC-PP descarta una prioridad nacional para las ayudas sociales como pide Vox",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/politica/gobierno-ccpp-descarta-prioridad-nacional-ayudas-sociales-20261221123335-nt.html",
+  "fecha": "2026-12-21T11:33:35.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Puigdemont asegura a la dirección de Junts que ejercerá de jefe de la oposición a pie de calle",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261221/11714023/puigdemont-asegura-direccion-junts-ejercera-jefe-oposicion-fuera-parlament.html",
+  "fecha": "2026-12-21T12:31:17.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "PP y Vox cierran un acuerdo para las Mesas de Congreso y Senado, con los 'populares' presidiendo las dos Cámaras",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
+  "fecha": "2026-12-21T12:46:46.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Pontón felicita as festas aos galegos cun vídeo no que anima a encarar o futuro con ilusión, paz, e solidariedade",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/21/span-langglponton-felicita-as-festas-aos-galegos-cun-video-anima-encarar-futuro-ilusion-paz-solidariedadespan/00031797853333192408235.htm",
+  "fecha": "2026-12-21T12:49:11.000Z",
+  "partidos": [
+   "bng"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+  "fecha": "2026-12-21T12:51:00.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP presidirá el Congreso y el Senado tras alcanzar un pacto con Vox",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html",
+  "fecha": "2026-12-21T12:53:25.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Feijóo cierra un acuerdo con Vox para el Congreso y el Senado: el PP presidirá las dos Cámaras",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-21/el-pp-cierra-un-primpresidira-el-congreso-y-el-senado-tras-cerrar-un-primer-acuerdo-con-vox_4489305/",
+  "fecha": "2026-12-21T13:02:00.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html",
+  "fecha": "2026-12-21T13:15:42.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Puigdemont se erige como jefe de la oposición pese a dejar el escaño autonómico",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/puigdemont-erige-jefe-oposicion-pese-dejar-escano-20261221141655-ntrc.html",
+  "fecha": "2026-12-21T13:16:55.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Emilio Delgado defiende el indulto a García Ortiz porque a su juicio se le condenó \"sin pruebas\" y tilda de \"festival de hipocresía\" las críticas de PP y Vox",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b29242ee85ece341d8b45c0.html",
+  "fecha": "2026-12-21T13:26:30.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Vox da la bienvenida a Clavijo a la \"prioridad nacional\" en vivienda y este lo niega",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/vox-da-bienvenida-clavijo-prioridad-nacional-vivienda-niega_1_13751223.html",
+  "fecha": "2026-12-21T13:27:45.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html",
+  "fecha": "2026-12-21T13:29:59.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE acusa a Rosa Dávila (CC) de buscar entre los trabajadores culpables de la crisis en el tranvía",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/tenerifeahora/cabildo/psoe-acusa-rosa-davila-cc-buscar-culpables-crisis-tranvia-trabajadores_1_13751276.html",
+  "fecha": "2026-12-21T13:42:55.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Moncloa pide \"respeto\" al PP tras el indulto a García Ortiz: \"Ya dijimos que acatábamos la sentencia, pero que no la compartíamos\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/moncloa-pide-respeto-pp-tras-indulto-garcia-ortiz-ya-dijimos-que-acatabamos-sentencia-pero-que-no-compartiamos_7076215_0.html",
+  "fecha": "2026-12-21T15:19:27.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El Parlamento aprueba los presupuestos de Canarias, que tampoco recogen este año la rebaja del IGIC prometida por CC y PP",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/economia/parlamento-aprueba-presupuestos-canarias-recogen-ano-rebaja-igic-prometida-cc-pp_1_13751574.html",
+  "fecha": "2026-12-21T15:28:42.000Z",
+  "partidos": [
+   "cc",
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Sánchez se reserva un último Consejo de Ministros antes de la investidura de Feijóo",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/sanchez-reserva-ultimo-consejo-ministros-investidura-feijoo-20261221170653-ntrc.html",
+  "fecha": "2026-12-21T16:06:54.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP presidirá el Congreso y el Senado tras sellar su primer gran pacto de la legislatura con Vox",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-vox-sellan-primer-gran-pacto-legislatura-20261221140705-ntrc.html",
+  "fecha": "2026-12-21T16:43:26.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
+  "fecha": "2026-12-21T17:04:57.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Primero Canarias apuesta por una transformación integral del Guiniguada",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/primero-canarias-apuesta-transformacion-integral-guiniguada-20261221180559-nt.html",
+  "fecha": "2026-12-21T17:18:46.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
+  "fecha": "2026-12-21T17:25:21.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Euskadi aprueba sus Cuentas de 2027 con más reproches entre el Gobierno y Bildu",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/euskadi-aprueba-cuentas-2027-reproches-gobierno-bildu-20261221133208-nt.html",
+  "fecha": "2026-12-21T17:51:35.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Vox fía su entrada al Gobierno a «la profundidad de los cambios» y avisa de que quedan los puntos «donde hay más fricción»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/vox-fia-entrada-gobierno-profundidad-cambios-avisa-20261221143556-ntrc.html",
+  "fecha": "2026-12-21T17:57:57.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE propone regular la capacidad de carga de los espacios naturales de Lanzarote y La Graciosa",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/psoe-propone-regular-capacidad-carga-espacios-naturales-lanzarote-graciosa_1_13752066.html",
+  "fecha": "2026-12-21T18:02:34.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/pp-presidira-congreso-senado-tras-llegar-acuerdo-20261221140642-nt.html",
+  "fecha": "2026-12-21T18:49:21.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "La Guardia Civil ve «determinante» el papel de los altos cargos del PSOE de Aragón para el despegue de Forestalia",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/guardia-civil-determinante-papel-altos-cargos-psoe-20261221191853-nt.html",
+  "fecha": "2026-12-21T18:50:54.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El Córdoba CF se interesa por Diego Sánchez para reforzar el lateral izquierdo",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-interesa-diego-sanchez-reforzar-lateral-izquierdo-20261221195703-nts.html",
+  "fecha": "2026-12-21T18:57:53.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP exige a Page que hable sobre Bono tras conocerse el papel de su familia en el desarrollo urbanístico de Valdeluz",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/pp-exige-page-hable-sobre-bono-tras-20261221192000-nt.html",
+  "fecha": "2026-12-21T18:58:45.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
+  "fecha": "2026-12-21T19:02:57.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Armengol farà la rèplica a Feijóo al debat d’investidura",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/armengol-fara-replica-feijoo-debat-d-investidura_1_5950599.html",
+  "fecha": "2026-12-21T19:09:03.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Patxi López continuará como portavoz del PSOE en el Congreso en el inicio de la nueva legislatura",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261221/11714335/patxi-lopez-continuara-portavoz-psoe-congreso-inicio-nueva-legislatura.html",
+  "fecha": "2026-12-21T19:13:30.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+  "fecha": "2026-12-21T19:14:53.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Las dos magistradas que exculparon a García Ortiz también absolvieron a cinco ex altos cargos del PSOE en los ERE por malversación",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/dos-magistradas-exculparon-garcia-ortiz-absolvieron-cinco-20261221164837-nts.html",
+  "fecha": "2026-12-21T19:17:50.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Los barones avalan por unanimidad la continuidad de Patxi López y Juan Espadas como portavoces del PSOE",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/armengol-replicara-feijoo-investidura-sentara-mesa-congreso-20261221202957-ntrc.html",
+  "fecha": "2026-12-21T19:31:01.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
+  "fecha": "2026-12-21T19:38:06.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
+  "fecha": "2026-12-21T19:42:12.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El edil del PP de Ribeira investigado por narcotráfico renuncia al acta y sale de la corporación",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/galicia/edil-pp-ribeira-investigado-narcotrafico-renuncia-acta-20261221204455-nt.html",
+  "fecha": "2026-12-21T19:44:56.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
+  "fecha": "2026-12-21T20:24:53.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Las izquierdas pactan para las mesas: el PSOE cede un puesto en el Congreso a ERC y otro en el Senado al Frente Amplio",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/izquierdas-pactan-mesas-psoe-cede-puesto-congreso-erc-senado-frente-amplio_1_13752304.html",
+  "fecha": "2026-12-21T20:27:55.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE coloca a María Jesús Montero como vicepresidenta del Senado",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/psoe-coloca-maria-jesus-montero-vicepresidenta-senado-20261221204247-nts.html",
+  "fecha": "2026-12-21T20:43:38.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+  "fecha": "2026-12-21T20:46:40.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
+  "fecha": "2026-12-21T20:58:59.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/primer-pacto-sillones-permite-pp-controlar-congreso-senado-vox-cerrar-programa-gobierno_1_13751484.html",
+  "fecha": "2026-12-21T21:01:52.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T21:06:54.309Z"
  }
 ]

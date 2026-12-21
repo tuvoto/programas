@@ -13876,6 +13876,16 @@
   "vista": "2026-12-20T19:22:04.513Z"
  },
  {
+  "titulo": "La Ertzaintza abre diligencias para investigar pintadas de apoyo a ETA y contra PP y Vox en un colegio de Leioa, Vizcaya",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/pais-vasco/2026/12/20/6b2803bffc6c8300448b4598.html",
+  "fecha": "2026-12-20T16:44:37.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
   "titulo": "PP y Vox denuncian que la mayoría de información recibida en el traspaso ya era pública: \"Es una tomadura de pelo\"",
   "medio": "Europa Press",
   "url": "https://www.europapress.es/nacional/noticia-pp-vox-denuncian-mayoria-informacion-recibida-traspaso-ya-era-publica-tomadura-pelo-20261220180135.html",
@@ -14003,5 +14013,245 @@
    "pp"
   ],
   "vista": "2026-12-20T19:22:04.513Z"
+ },
+ {
+  "titulo": "El PSOE denuncia un ataque a su sede en Aguilar de Campoo",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261220/11713450/psoe-denuncia-ataque-sede-aguilar-campoo.html",
+  "fecha": "2026-12-20T18:50:44.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Armengol es compromet a defensar “el llegat” de Sánchez i a fer una oposició “contundent”",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/armengol-compromet-defensar-llegat-sanchez-oposicio-contundent_25_5949737.html",
+  "fecha": "2026-12-20T19:24:04.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Alberto Hernández Garrobo será el candidato del PSOE a la Alcaldía de Villarrubia de Santiago",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/alberto-hernandez-garrobo-candidato-psoe-alcaldia-villarrubia-20261220205050-nt.html",
+  "fecha": "2026-12-20T19:50:51.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "PP y Vox apuran los plazos para un primer acuerdo mientras buscan cómo encajar la \"remigración\" impuesta por los ultras",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-vox-apuran-plazos-primer-acuerdo-buscan-encajar-remigracion-impuesta-ultras_1_13746914.html",
+  "fecha": "2026-12-20T20:24:06.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "La negociación de la Mesa del Congreso con el PSOE provoca el primer tira y afloja entre las izquierdas alternativas",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/negociacion-mesa-congreso-psoe-provoca-primer-tira-afloja-izquierdas-alternativas_1_13746262.html",
+  "fecha": "2026-12-20T20:24:07.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El expolítico del PP Rodrigo de Santos enfila la prisión para cumplir una segunda condena por abusos sexuales",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/expolitico-pp-rodrigo-santos-enfila-prision-cumplir-segunda-condena-abusos-sexuales_1_13734691.html",
+  "fecha": "2026-12-20T20:24:08.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Colofón a la era del abrazo al 'lawfare' desde Moncloa: García Ortiz, símbolo del choque de Sánchez contra la Justicia y Ayuso",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html",
+  "fecha": "2026-12-20T21:49:30.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "La última peineta de Sánchez a la Justicia",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/agustin-pery-ultima-peineta-sanchez-justicia-20261220231739-nt.html",
+  "fecha": "2026-12-20T22:19:09.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/",
+  "fecha": "2026-12-20T22:27:00.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP afirma que el PSOE se marcha del Gobierno \"indultando delincuentes\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/20/6b28544e21efa08d6f8b4578.html",
+  "fecha": "2026-12-20T22:31:12.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP califica de “vergonzoso” el indulto al ex fiscal general del Estado Álvaro García Ortiz",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html",
+  "fecha": "2026-12-20T22:34:43.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP califica de \"vergonzosa\" la decisión de indultar al ex fiscal general",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/pp-califica-vergonzosa-decision-indultar-ex-fiscal-general-estado_7075952_0.html",
+  "fecha": "2026-12-20T22:41:56.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP acusa a Sánchez de \"condescendencia con el delito\" por el indulto a García Ortiz: \"Enfermiza\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-acusa-sanchez-condescendencia-delito-indulto-garcia-ortiz-enfermiza_1_13749969.html",
+  "fecha": "2026-12-20T22:43:32.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El diálogo de PP y Vox encara la recta definitiva con el primer 'test' público mientras Abascal se reserva la decisión clave",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html",
+  "fecha": "2026-12-20T23:00:26.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "La constitución de las Cortes alumbrará este miércoles el primer pacto entre Feijóo y Abascal rumbo hacia la investidura",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/constitucion-cortes-alumbrara-miercoles-primer-pacto-feijoo-20261221000425-ntrc.html",
+  "fecha": "2026-12-20T23:05:31.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El núcleo duro con el que Abascal deshoja la margarita de Vox",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/nucleo-duro-abascal-deshoja-margarita-tomar-gran-20261221000903-ntrc.html",
+  "fecha": "2026-12-20T23:10:08.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El PP carga contra Sánchez y la gestora del PSOE por «indultar delincuentes»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pp-carga-sanchez-gestora-psoe-indultar-delincuentes-20261220232437-ntrc.html",
+  "fecha": "2026-12-20T23:10:44.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Sánchez desoye la exigencia de Feijóo y el criterio del Supremo e indultará este lunes al ex fiscal general",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/sanchez-fuerza-limites-gobierno-funciones-indulta-exfiscal-20261201221845-ntrc.html",
+  "fecha": "2026-12-20T23:16:37.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Susana Camarero: «Con Feijóo, la Comunitat no pasará otros ocho años sin financiación»",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/susana-camarero-feijoo-comunitat-pasara-ocho-anos-20261218001003-nt.html",
+  "fecha": "2026-12-20T23:25:06.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "Sánchez indultará a García Ortiz en el Consejo de Ministros de este lunes",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html",
+  "fecha": "2026-12-20T23:38:59.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "La votación de los últimos decretos de la 'era Sánchez' mete toda la presión sobre el PNV",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/votacion-ultimos-decretos-era-sanchez-mete-presion-20261220005012-nt.html",
+  "fecha": "2026-12-20T23:51:02.000Z",
+  "partidos": [
+   "pnv",
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+  "fecha": "2026-12-21T00:01:31.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
+ },
+ {
+  "titulo": "El Gobierno acusa al PP de \"generar polémicas vacías\" con el traspaso de poderes para desviar el foco de su negociación con Vox",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html",
+  "fecha": "2026-12-21T00:07:26.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-21T00:25:42.029Z"
  }
 ]

@@ -14616,6 +14616,16 @@
   "vista": "2026-12-21T21:06:54.309Z"
  },
  {
+  "titulo": "Puigdemont abona su candidatura a la Generalitat como líder del independentismo: \"Quiere encabezar la alternativa a Illa\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/21/6b2939a5fdddff1e188b45ab.html",
+  "fecha": "2026-12-21T14:37:33.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
   "titulo": "Moncloa pide \"respeto\" al PP tras el indulto a García Ortiz: \"Ya dijimos que acatábamos la sentencia, pero que no la compartíamos\"",
   "medio": "20minutos",
   "url": "https://www.20minutos.es/nacional/moncloa-pide-respeto-pp-tras-indulto-garcia-ortiz-ya-dijimos-que-acatabamos-sentencia-pero-que-no-compartiamos_7076215_0.html",
@@ -14645,6 +14655,16 @@
    "pp"
   ],
   "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El concejal del PP de Ribeira investigado por narcotráfico renuncia al acta y se reincorpora a su puesto de trabajo",
+  "medio": "La Voz de Galicia",
+  "url": "https://www.lavozdegalicia.es/noticia/barbanza/ribeira/2026/12/21/concejal-pp-ribeira-investigado-narcotrafico-renuncia-acta-reincorpora-puesto-trabajo/00031797869797276847274.htm",
+  "fecha": "2026-12-21T16:25:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
  },
  {
   "titulo": "El PP presidirá el Congreso y el Senado tras sellar su primer gran pacto de la legislatura con Vox",
@@ -14688,6 +14708,16 @@
    "vox"
   ],
   "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "Primero Canarias propone ampliar la recuperación del Guiniguada para conectar los barrios",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/primero-canarias-propone-ampliar-recuperacion-guiniguada-conectar-20261221183221-nt.html",
+  "fecha": "2026-12-21T17:32:25.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
  },
  {
   "titulo": "Euskadi aprueba sus Cuentas de 2027 con más reproches entre el Gobierno y Bildu",
@@ -14914,5 +14944,93 @@
    "vox"
   ],
   "vista": "2026-12-21T21:06:54.309Z"
+ },
+ {
+  "titulo": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
+  "fecha": "2026-12-21T21:07:11.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "ERC entrará en la Mesa del Congreso por primera vez gracias al PSOE, pero la derecha conserva la mayoría",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-21/erc-congreso-psoe-senado-frente-amplio_4489780/",
+  "fecha": "2026-12-21T21:12:00.000Z",
+  "partidos": [
+   "erc",
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "ERC entrarà per primer cop a la mesa del Congrés després d’un acord amb el PSOE",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/erc-entrara-cop-mesa-congres-despres-d-acord-psoe_25_5950886.html",
+  "fecha": "2026-12-21T21:58:57.000Z",
+  "partidos": [
+   "erc",
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "El PP y Vox riegan con 700.000 euros a Lo Rat Penat y a RACV para actividades en un valenciano contrario a la AVL",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/valencia/pp-vox-riegan-700-000-euros-rat-penat-racv-actividades-valenciano-contrario-avl_1_13751001.html",
+  "fecha": "2026-12-21T22:00:48.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "Page rechaza el indulto a García Ortiz y no se descarta para liderar el PSOE: \"Hay mucha gente que sabe lo que está en mi cabeza\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/page-rechaza-indulto-garcia-ortiz-no-se-descarta-para-liderar-psoe-hay-mucha-gente-que-sabe-que-esta-mi-cabeza_7076443_0.html",
+  "fecha": "2026-12-21T22:11:15.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
+  "fecha": "2026-12-21T22:45:19.000Z",
+  "partidos": [
+   "erc",
+   "frente-amplio",
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "El PSPV se aleja del sanchismo y prefiere el congreso del PSOE después de mayo",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/politica/pspv-aleja-sanchismo-prefiere-congreso-psoe-despues-20261221001705-nt.html",
+  "fecha": "2026-12-21T23:32:28.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
+ },
+ {
+  "titulo": "Vox gana fuerza para negociar ministerios tras hacerse el PP con las presidencias de las Cortes",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/vox-gana-fuerza-negociar-ministerios-tras-hacerse-20261222012638-nt.html",
+  "fecha": "2026-12-22T00:27:21.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-22T02:42:05.599Z"
  }
 ]

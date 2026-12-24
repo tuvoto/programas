@@ -16666,6 +16666,18 @@
   "vista": "2026-12-23T19:03:05.260Z"
  },
  {
+  "titulo": "Junts pacta con el PNV, Coalición Canaria y Agrupación Socialista Gomera para formar grupo en el Senado",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261223/11716029/junts-pacta-pnv-coalicion-canaria-agrupacion-socialista-gomera-formar-grupo-senado.html",
+  "fecha": "2026-12-23T18:35:41.000Z",
+  "partidos": [
+   "cc",
+   "junts",
+   "pnv"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
   "titulo": "Feijóo prevé ir ya investido al Consejo Europeo del 21 de enero incluso sin acuerdo cerrado con Vox",
   "medio": "El Correo",
   "url": "https://www.elcorreo.com/politica/feijoo-preve-investido-consejo-europeo-enero-incluso-20261223194048-ntrc.html",
@@ -16685,5 +16697,228 @@
    "vox"
   ],
   "vista": "2026-12-23T19:03:05.260Z"
+ },
+ {
+  "titulo": "Los cuatro diputados de Adelante Andalucía prometen su escaño en el Congreso por «imperativo legal y por Andalucía libre»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/cuatro-diputados-adelante-andalucia-prometen-escano-congreso-20261223195748-nts.html",
+  "fecha": "2026-12-23T19:00:43.000Z",
+  "partidos": [
+   "adelante"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Aquesta és la idea del Sindicat de Llogateres per mantenir els topalls si el PP i Vox deroguen el paraigua estatal",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/economia/immobiliari/aquesta-idea-sindicat-llogateres-mantenir-topalls-pp-vox-deroguen-paraigua-estatal_1_5952580.html",
+  "fecha": "2026-12-23T19:05:12.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo parlamentario en el Senado, aunque dependerán del PSOE",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/junts-pnv-cc-asg-anuncian-acuerdo-formar-grupo-parlamentario-senado_1_13757314.html",
+  "fecha": "2026-12-23T19:07:28.000Z",
+  "partidos": [
+   "cc",
+   "junts",
+   "pnv",
+   "psoe"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "El Rey abrirá el lunes la ronda de consultas para la investidura con la ausencia de ERC, Bildu, Junts, BNG y Adelante Andalucía",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html",
+  "fecha": "2026-12-23T19:16:41.000Z",
+  "partidos": [
+   "adelante",
+   "bildu",
+   "bng",
+   "erc",
+   "junts"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+  "fecha": "2026-12-23T19:20:00.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+  "fecha": "2026-12-23T19:21:33.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Las víctimas navarras de ETA piden al nuevo Gobierno de Feijóo que \"reedifique\" la convivencia",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/victimas-navarras-eta-piden-nuevo-gobierno-feijoo-reedifique-convivencia-847032-15.html",
+  "fecha": "2026-12-23T20:01:52.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Vox estrena representación en el Congreso por las cinco provincias de Castilla-La Mancha",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-la-mancha/vox-estrena-representacion-congreso-cinco-provincias-castillala-20261223212736-nt.html",
+  "fecha": "2026-12-23T20:27:37.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "El PSOE confirma como candidatos a las municipales de mayo a los alcaldes de León, Palencia y Soria",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/castilla-leon/psoe-confirma-candidatos-municipales-mayo-alcaldes-leon-20261223205235-nt.html",
+  "fecha": "2026-12-23T20:31:37.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+  "fecha": "2026-12-23T20:32:11.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
+  "fecha": "2026-12-23T20:38:37.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Pedro Rollán, el hombre discreto al que Feijóo mantiene al frente del Senado",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/pedro-rollan-hombre-discreto-feijoo-mantiene-frente-senado_1_13755659.html",
+  "fecha": "2026-12-23T20:38:38.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener \"influencia\" en el Parlamento Europeo",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/policia-sospecha-gran-empresario-inmobiliario-financio-alvise-influencia-parlamento-europeo_1_13756630.html",
+  "fecha": "2026-12-23T20:38:38.000Z",
+  "partidos": [
+   "salf"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "La apisonadora de Vox en la gestión ambiental de Castilla y León: \"No sabemos quién va a dar de comer a los animales el 1 de enero\"",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/apisonadora-vox-gestion-ambiental-castilla-leon-no-dar-comer-animales-1-enero_1_13757050.html",
+  "fecha": "2026-12-23T20:38:44.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "El PSOE se entrega a tres 'sabelotodo' del Congreso para sobrevivir al 'rodillo' de una alianza PP-Vox",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html",
+  "fecha": "2026-12-23T21:34:59.000Z",
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+  "fecha": "2026-12-23T21:35:13.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+  "fecha": "2026-12-23T21:35:18.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "¡Qué miedo da Vox! Mazón agredido",
+  "medio": "Las Provincias",
+  "url": "https://www.lasprovincias.es/opinion/pablo-salazar-miedo-vox-mazon-agredido-20261224233514-nt.html",
+  "fecha": "2026-12-23T22:35:14.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Feijóo ante el reto de gestionar las dos derechas",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1bf0e9cf4a4e218b4574.html",
+  "fecha": "2026-12-23T22:59:51.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "Feijóo ordena «revertir» la última legislatura de Sánchez",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html",
+  "fecha": "2026-12-24T00:14:43.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
+ },
+ {
+  "titulo": "El PSOE, ante el reto de recomponerse en la oposición",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/psoe-ante-reto-recomponerse-oposicion-20261224011356-nt.html",
+  "fecha": "2026-12-24T00:15:19.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-24T01:30:23.947Z"
  }
 ]

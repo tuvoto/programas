@@ -17362,6 +17362,16 @@
   "vista": "2026-12-25T10:41:28.760Z"
  },
  {
+  "titulo": "Sánchez abandona la Moncloa con récord de gasto en nombramientos a dedo: 149 millones de euros",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/",
+  "fecha": "2026-12-25T04:00:00.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
   "titulo": "El PSC aspira a que la futura ejecutiva del PSOE preserve las políticas de Pedro Sánchez",
   "medio": "El País",
   "url": "https://elpais.com/espana/catalunya/2026-12-25/el-psc-aspira-a-que-la-futura-ejecutiva-del-psoe-preserve-las-politicas-de-pedro-sanchez.html",
@@ -17399,7 +17409,8 @@
   "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
   "fecha": "2026-12-25T06:45:33.000Z",
   "partidos": [
-   "pp"
+   "pp",
+   "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
  },
@@ -17420,7 +17431,8 @@
   "url": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html",
   "fecha": "2026-12-25T07:55:08.000Z",
   "partidos": [
-   "pp"
+   "pp",
+   "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
  },
@@ -17471,7 +17483,8 @@
   "url": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
   "fecha": "2026-12-25T08:57:51.000Z",
   "partidos": [
-   "pp"
+   "pp",
+   "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
  },
@@ -17491,7 +17504,8 @@
   "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
   "fecha": "2026-12-25T09:09:53.000Z",
   "partidos": [
-   "pp"
+   "pp",
+   "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
  },
@@ -17515,6 +17529,16 @@
    "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
+ },
+ {
+  "titulo": "Puigdemont invoca el \"espíritu de confrontación\" de Macià y Junqueras carga contra Álvarez de Toledo por \"la persecución del catalán\"",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
+  "fecha": "2026-12-25T09:51:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
  },
  {
   "titulo": "El BNG acusa a Felipe VI de \"abrazar la ola reaccionaria\" con su discurso navideño",
@@ -17566,5 +17590,116 @@
    "psoe"
   ],
   "vista": "2026-12-25T10:41:28.760Z"
+ },
+ {
+  "titulo": "CC comparte la reflexión de Felipe VI de \"superar el clima de confrontación política\" para poder avanzar",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/islas-canarias/noticia-cc-comparte-reflexion-felipe-vi-superar-clima-confrontacion-politica-poder-avanzar-20261225115104.html",
+  "fecha": "2026-12-25T10:51:04.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "Coalición Canaria echa en falta una mención a El Hierro en el discurso del rey",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/politica/coalicion-canaria-echa-falta-mencion-hierro-discurso-rey_1_13759019.html",
+  "fecha": "2026-12-25T10:53:23.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "El PP manifiesta \"plena sintonía\" con el discurso del Rey: \"Compartimos este mensaje de concordia y unidad\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-pp-manifiesta-plena-sintonia-discurso-rey-compartimos-mensaje-concordia-unidad-20261225121033.html",
+  "fecha": "2026-12-25T11:10:33.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "El PSOE valora positivamente el discurso del Rey y se suma a su deseo de \"avanzar en democracia\"",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia-20261225123816.html",
+  "fecha": "2026-12-25T11:38:16.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "Olga Alcaraz Sendra, física de la UPC: “Les bateries de sodi són una bona notícia”",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/ciencia-medi-ambient/olga-alcaraz-sendra-fisica-upc-bateries-sodi-son-bona-noticia_1_5945005.html",
+  "fecha": "2026-12-25T15:42:17.000Z",
+  "partidos": [
+   "upc"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "El PP i Vox arriben a l’hora de la veritat",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/pp-vox-arriben-l-hora-veritat_1_5953162.html",
+  "fecha": "2026-12-25T16:00:24.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "CC comparte la llamada al diálogo del rey, pero echa en falta una mención a El Hierro",
+  "medio": "Canarias7",
+  "url": "https://www.canarias7.es/politica/comparte-llamada-dialogo-rey-echa-falta-mencion-20261225171545-nt.html",
+  "fecha": "2026-12-25T16:16:28.000Z",
+  "partidos": [
+   "cc"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "Antonio Sanz se descarta como ministro del Gobierno de Feijóo: «No está en los planes»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/antonio-sanz-descarta-ministro-gobierno-feijoo-planes-20261225151207-nts.html",
+  "fecha": "2026-12-25T16:25:17.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html",
+  "fecha": "2026-12-25T17:29:32.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras sobre Urda y Adamuz",
+  "medio": "elDiario.es",
+  "url": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
+  "fecha": "2026-12-25T17:38:35.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
+ },
+ {
+  "titulo": "El PNV reprocha al Rey que su discurso fuera «más de lo mismo»",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/pnv-reprocha-rey-discurso-20261225115252-nt.html",
+  "fecha": "2026-12-25T18:07:04.000Z",
+  "partidos": [
+   "pnv"
+  ],
+  "vista": "2026-12-25T18:45:33.303Z"
  }
 ]

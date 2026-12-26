@@ -17703,6 +17703,17 @@
   "vista": "2026-12-25T18:45:33.303Z"
  },
  {
+  "titulo": "La feria de Navidad y un sistema de contratación irregular: la investigación por corrupción que sacude al PP y a CC en Lanzarote",
+  "medio": "Canarias Ahora",
+  "url": "https://www.eldiario.es/canariasahora/tribunales/feria-navidad-sistema-contratacion-irregular-investigacion-corrupcion-sacude-pp-cc-lanzarote_1_13754374.html",
+  "fecha": "2026-12-25T20:55:19.000Z",
+  "partidos": [
+   "cc",
+   "pp"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
   "titulo": "La Sindicatura cuestiona que 78 millones sean suficientes para pagar un pufo del PP que obliga a demoler dos rascacielos en Benidorm",
   "medio": "elDiario.es Comunitat Valenciana",
   "url": "https://www.eldiario.es/comunitat-valenciana/sindicatura-cuestiona-78-millones-sean-suficientes-pagar-pufo-pp-obliga-demoler-rascacielos-benidorm_1_13758243.html",
@@ -17771,5 +17782,99 @@
    "vox"
   ],
   "vista": "2026-12-26T01:14:44.259Z"
+ },
+ {
+  "titulo": "El legado silencioso del 'Junts' de Jaén: tranvía tras 15 años y un centro puntero de la Defensa",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/junts-jaen-tranvia-cetedex-defensa_4489735/",
+  "fecha": "2026-12-26T04:00:00.000Z",
+  "partidos": [
+   "junts"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Llorca esquiva otra negociación con Vox antes de las elecciones y agotará su mandato sin los presupuestos de 2027",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-26/llorca-negociacion-vox-elecciones-presupuestos-2027_4493431/",
+  "fecha": "2026-12-26T04:00:00.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
+  "fecha": "2026-12-26T04:30:01.000Z",
+  "partidos": [
+   "adelante"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+  "fecha": "2026-12-26T04:30:01.000Z",
+  "partidos": [
+   "bildu",
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Vox culmina en 2026 su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
+  "fecha": "2026-12-26T06:41:02.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Un año de contrastes en la izquierda: del auge territorial a la crisis de Podemos e IU",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/26/6b2f7ca0fdddff2b668b456e.html",
+  "fecha": "2026-12-26T08:42:05.000Z",
+  "partidos": [
+   "podemos"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Espadaler defensa la llei catalana de memòria i afirma que “no es veurà afectada” per un govern PP-Vox",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/govern/espadaler-defensa-llei-catalana-memoria-afirma-no-veura-afectada-govern-pp-vox_25_5954074.html",
+  "fecha": "2026-12-26T09:13:10.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "Vox defiende que la Junta de Andalucía tome medidas contra el «efecto llamada» en inmigración",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/vox-defiende-junta-andalucia-tome-medidas-efecto-20261226102959-nts.html",
+  "fecha": "2026-12-26T09:30:39.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
+ },
+ {
+  "titulo": "El concejal del PSOE detenido por el caso Forestalia guardaba un pen sobre obras públicas y copias de informes de la UCO",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+  "fecha": "2026-12-26T10:00:47.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-26T10:09:10.439Z"
  }
 ]

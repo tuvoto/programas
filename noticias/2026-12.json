@@ -19743,6 +19743,7 @@
   "url": "https://www.elcorreo.com/politica/politica-exterior-principal-escollo-negociacion-pp-vox-20261229163209-ntrc.html",
   "fecha": "2026-12-29T15:51:09.000Z",
   "partidos": [
+   "pp",
    "vox"
   ],
   "vista": "2026-12-29T17:19:39.603Z"
@@ -19929,6 +19930,16 @@
   "vista": "2026-12-29T23:43:38.975Z"
  },
  {
+  "titulo": "El aviso de una alcaldesa del PP al 112 en plena dana: \"Estamos llamando desde las tres de la tarde, es desesperante\"",
+  "medio": "elDiario.es Comunitat Valenciana",
+  "url": "https://www.eldiario.es/comunitat-valenciana/aviso-alcaldesa-pp-112-plena-dana-llamando-tres-tarde-desesperante_1_13757238.html",
+  "fecha": "2026-12-29T21:01:29.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
   "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
   "medio": "El Mundo",
   "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
@@ -19948,5 +19959,109 @@
    "pnv"
   ],
   "vista": "2026-12-29T23:43:38.975Z"
+ },
+ {
+  "titulo": "Vivas pide a Feijóo \"una estrategia de Estado\" para Ceuta con \"10 ejes prioritarios\": de devolver a los 11.000 inmigrantes que quedan en la ciudad a mejoras fiscales",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html",
+  "fecha": "2026-12-30T01:20:16.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "El Mapa Local de Geroa y EH Bildu sigue pendiente 10 años después",
+  "medio": "Diario de Navarra",
+  "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/mapa-local-geroa-eh-bildu-sigue-pendiente-10-anos-847575-15.html",
+  "fecha": "2026-12-30T04:00:00.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "El retorno del túnel bajo el Guadalquivir, una obra de Aznar que tumbó Zapatero y ahora hereda Feijóo",
+  "medio": "El Confidencial",
+  "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-30/el-retorno-del-tunel-bajo-el-guadalquivir-una-obra-de-aznar-que-tumbo-zapatero-y-ahora-hereda-feijoo_4495616/",
+  "fecha": "2026-12-30T04:00:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
+  "medio": "El País",
+  "url": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html",
+  "fecha": "2026-12-30T04:30:01.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "Feijóo será investido el día 13 pero aún no sabe si Vox estará en su Gobierno",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
+  "fecha": "2026-12-30T05:00:00.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "Vox a dins o a fora?",
+  "medio": "Ara",
+  "url": "https://www.ara.cat/politica/vox-fora_129_5956640.html",
+  "fecha": "2026-12-30T06:00:15.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\"",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html",
+  "fecha": "2026-12-30T06:02:33.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "El PSOE despide 2026 tras perder la Moncloa y con un horizonte incierto para superar el liderazgo \"irrepetible\" de Sánchez",
+  "medio": "20minutos",
+  "url": "https://www.20minutos.es/nacional/psoe-despide-2026-tras-perder-moncloa-con-un-horizonte-incierto-que-busca-superar-liderazgo-irrepetible-pedro-sanchez_7073265_0.html",
+  "fecha": "2026-12-30T06:03:04.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "El PSOE andaluz se prepara para la salida de María Jesús Montero tras su salto al Senado: «No aguanta otra campaña»",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html",
+  "fecha": "2026-12-30T06:07:17.000Z",
+  "partidos": [
+   "psoe"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
+ },
+ {
+  "titulo": "Feijóo encara la recta final de la negociación con el rol de Vox aún por resolver",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/feijoo-afronta-recta-final-negociacion-vox-tres-20261230011511-nt.html",
+  "fecha": "2026-12-30T06:14:57.000Z",
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-30T06:39:05.587Z"
  }
 ]

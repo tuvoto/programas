@@ -20466,6 +20466,16 @@
   "vista": "2026-12-30T23:40:26.253Z"
  },
  {
+  "titulo": "De qué duda Abascal",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/31/6b354713e85ecedf2e8b459f.html",
+  "fecha": "2026-12-30T23:00:17.000Z",
+  "partidos": [
+   "vox"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
+ },
+ {
   "titulo": "Feijóo encara un Consejo Europeo determinante sin saber aún si gobernará con Vox",
   "medio": "El Correo",
   "url": "https://www.elcorreo.com/politica/feijoo-encara-consejo-europeo-determinante-saber-gobernara-20261231000357-ntrc.html",
@@ -20555,7 +20565,8 @@
   "partidos": [
    "bng",
    "compromis",
-   "erc"
+   "erc",
+   "junts"
   ],
   "vista": "2026-12-31T17:16:01.239Z"
  },
@@ -20596,7 +20607,8 @@
   "fecha": "2026-12-31T11:29:03.000Z",
   "partidos": [
    "bildu",
-   "erc"
+   "erc",
+   "junts"
   ],
   "vista": "2026-12-31T17:16:01.239Z"
  },
@@ -20788,6 +20800,18 @@
   "vista": "2026-12-31T17:16:01.239Z"
  },
  {
+  "titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
+  "fecha": "2026-12-31T14:18:36.000Z",
+  "partidos": [
+   "bildu",
+   "erc",
+   "pp"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
+ },
+ {
   "titulo": "Compromís rechaza reunirse con Feijóo porque «lo tiene todo arreglado con Vox para recortar derechos»",
   "medio": "Las Provincias",
   "url": "https://www.lasprovincias.es/politica/compromis-rechaza-reunirse-feijoo-arreglado-vox-recortar-20261231154404-nt.html",
@@ -20798,6 +20822,17 @@
    "vox"
   ],
   "vista": "2026-12-31T17:16:01.239Z"
+ },
+ {
+  "titulo": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-frente-amplio-decidira-proxima-mesa-partidos-si-acude-ronda-contactos-feijoo-20261231162026.html",
+  "fecha": "2026-12-31T15:20:26.000Z",
+  "partidos": [
+   "frente-amplio",
+   "pp"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
  },
  {
   "titulo": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
@@ -20829,5 +20864,56 @@
    "pp"
   ],
   "vista": "2026-12-31T17:16:01.239Z"
+ },
+ {
+  "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+  "medio": "Europa Press",
+  "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+  "fecha": "2026-12-31T17:07:16.000Z",
+  "partidos": [
+   "bng",
+   "compromis",
+   "erc",
+   "pnv",
+   "pp",
+   "psoe",
+   "upn"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
+ },
+ {
+  "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+  "fecha": "2026-12-31T18:06:37.000Z",
+  "partidos": [
+   "cc",
+   "pnv",
+   "pp",
+   "psoe"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
+ },
+ {
+  "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+  "fecha": "2026-12-31T18:09:51.000Z",
+  "partidos": [
+   "bildu",
+   "pp",
+   "vox"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
+ },
+ {
+  "titulo": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
+  "medio": "El Mundo",
+  "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html",
+  "fecha": "2026-12-31T20:48:10.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2026-12-31T23:40:07.387Z"
  }
 ]

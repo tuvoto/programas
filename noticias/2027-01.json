@@ -1,0 +1,33 @@
+[
+ {
+  "titulo": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
+  "medio": "ABC",
+  "url": "https://www.abc.es/espana/feijoo-hereda-sanchez-pais-institucionalmente-debilitado-20270101010310-nt.html",
+  "fecha": "2027-01-01T00:06:00.000Z",
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "vista": "2027-01-01T07:03:06.063Z"
+ },
+ {
+  "titulo": "¿Quién será el ministro catalán de Feijóo?",
+  "medio": "La Vanguardia",
+  "url": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
+  "fecha": "2027-01-01T05:00:00.000Z",
+  "partidos": [
+   "pp"
+  ],
+  "vista": "2027-01-01T07:03:06.063Z"
+ },
+ {
+  "titulo": "Hazte Oír denuncia a Bildu por la presunta malversación de más de 12 millones de euros públicos",
+  "medio": "El Correo",
+  "url": "https://www.elcorreo.com/politica/hazte-oir-denuncia-bildu-presunta-malversacion-millones-20261201070023-ntrc.html",
+  "fecha": "2027-01-01T06:11:21.000Z",
+  "partidos": [
+   "bildu"
+  ],
+  "vista": "2027-01-01T07:03:06.063Z"
+ }
+]
